@@ -1,5 +1,19 @@
 [
   {
+    "nttNo": "471296",
+    "title": "(자료제공) 서울동물원, 제3호 거점동물원 선정",
+    "id": "seoul-471296",
+    "region": "seoul",
+    "region_name": "서울특별시",
+    "dept": "서울대공원 서울대공원",
+    "date": "2026-11-29",
+    "category": "환경",
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [],
+    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=471296"
+  },
+  {
     "nttNo": "471245",
     "title": "서울광장 스케이트장 금·토요일 자정 넘어까지 즐긴다… 12월 18일 개장",
     "id": "seoul-471245",
@@ -5962,19 +5976,5 @@
     "importance": "낮음",
     "summary": [],
     "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=468624"
-  },
-  {
-    "nttNo": "468623",
-    "title": "(석간) 서울 아파트 매매 실거래가격 상승 지속...1년 새 15.50% 상승",
-    "id": "seoul-468623",
-    "region": "seoul",
-    "region_name": "서울특별시",
-    "dept": "주택실 부동산정책개발센터",
-    "date": "2026-10-22",
-    "category": "주택",
-    "importance_score": 100,
-    "importance": "높음",
-    "summary": [],
-    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=468623"
   }
 ]
