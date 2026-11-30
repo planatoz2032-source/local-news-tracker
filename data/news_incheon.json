@@ -1,5 +1,98 @@
 [
   {
+    "repSeq": "DOM_0000000016118589",
+    "title": "인천시, 대광위 광역버스 준공영제 첫 선정…2개 신설 노선 국비 지원",
+    "date": "2026-11-30",
+    "dept": "버스정책과",
+    "id": "incheon-DOM_0000000016118589",
+    "region": "incheon",
+    "region_name": "인천광역시",
+    "nttNo": "DOM_0000000016118589",
+    "category": null,
+    "importance_score": 115,
+    "importance": "높음",
+    "summary": [
+      "인천시, 대광위 광역버스 준공영제 첫 선정…2개 신설 노선 국비 지원",
+      "인천시, 대광위 광역버스 준공영제 첫 선정…2개 신설 노선 국비 지원",
+      "버스정책과 / 송재인 (032-440-3982)"
+    ],
+    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016118589"
+  },
+  {
+    "repSeq": "DOM_0000000016118588",
+    "title": "인천시, 전국 최초‘공공디자인 인공지능(AI) 툴킷’으로 시민과 도시 과제 찾는다",
+    "date": "2026-11-30",
+    "dept": "도시디자인과",
+    "id": "incheon-DOM_0000000016118588",
+    "region": "incheon",
+    "region_name": "인천광역시",
+    "nttNo": "DOM_0000000016118588",
+    "category": null,
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [
+      "인천시, 전국 최초‘공공디자인 인공지능(AI) 툴킷’으로 시민과 도시 과제 찾는다",
+      "인천시, 전국 최초‘공공디자인 인공지능(AI) 툴킷’으로 시민과 도시 과제 찾는다",
+      "도시디자인과 / 유혜림 (032-440-4793)"
+    ],
+    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016118588"
+  },
+  {
+    "repSeq": "DOM_0000000016117710",
+    "title": "인천시, 여성폭력 추방주간 맞아 30일 시청서 기념행사 열어",
+    "date": "2026-11-30",
+    "dept": "여성정책과",
+    "id": "incheon-DOM_0000000016117710",
+    "region": "incheon",
+    "region_name": "인천광역시",
+    "nttNo": "DOM_0000000016117710",
+    "category": null,
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [
+      "인천시가 여성폭력 추방주간을 맞아 폭력 예방과 피해자 보호에 대한 시민 공감대 확산에 나섰다.\r\n\r\n인천광역시(시장 박찬대)는 여성폭력 추방주간(11월 25일~12월 1일)을 맞아 30일 시청 대회의실에서 '함께 만드는 폭력 없는 성평등한 사회'를 슬로건"
+    ],
+    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016117710"
+  },
+  {
+    "repSeq": "DOM_0000000016115329",
+    "title": "인천시, '글로벌 인공지능(AI) 허브' 유치 공동선언…공모 앞두고 지역 역량 결집",
+    "date": "2026-11-30",
+    "dept": "AI혁신과",
+    "id": "incheon-DOM_0000000016115329",
+    "region": "incheon",
+    "region_name": "인천광역시",
+    "nttNo": "DOM_0000000016115329",
+    "category": null,
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [
+      "인천시, '글로벌 인공지능(AI) 허브' 유치 공동선언…공모 앞두고 지역 역량 결집",
+      "인천시, '글로벌 인공지능(AI) 허브' 유치 공동선언…공모 앞두고 지역 역량 결집",
+      "AI혁신과 / 김준희 (032-440-3275)"
+    ],
+    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016115329"
+  },
+  {
+    "repSeq": "DOM_0000000016111432",
+    "title": "인천시,‘2027 대한민국 해상풍력 대전’개최… 글로벌 해상 풍력 산업 교류 거점 도약",
+    "date": "2026-11-30",
+    "dept": "신재생에너지과",
+    "id": "incheon-DOM_0000000016111432",
+    "region": "incheon",
+    "region_name": "인천광역시",
+    "nttNo": "DOM_0000000016111432",
+    "category": null,
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [
+      "인천시,‘2027 대한민국 해상풍력 대전’개최… 글로벌 해상 풍력 산업 교류 거점 도약",
+      "인천시,‘2027 대한민국 해상풍력 대전’개최… 글로벌 해상 풍력 산업 교류 거점 도약",
+      "신재생에너지과 / 안성주 (032-440-4162)"
+    ],
+    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016111432"
+  },
+  {
     "repSeq": "DOM_0000000016111426",
     "title": "인천시 중문소식지 『인천지창(仁川之窗)』, 대한민국 커뮤니케이션대상 2년 연속 수상",
     "date": "2026-11-30",
@@ -7407,98 +7500,5 @@
       "재외동포협력과 / 김진경 (032-440-1533)"
     ],
     "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015696959"
-  },
-  {
-    "repSeq": "DOM_0000000015696940",
-    "title": "인천시,‘자원순환센터 현장 견학’운영… 직접 보고 공감하는 소통 행보",
-    "date": "2026-10-06",
-    "dept": "자원순환정책과",
-    "id": "incheon-DOM_0000000015696940",
-    "region": "incheon",
-    "region_name": "인천광역시",
-    "nttNo": "DOM_0000000015696940",
-    "category": null,
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [
-      "인천시,‘자원순환센터 현장 견학’운영… 직접 보고 공감하는 소통 행보",
-      "인천시,‘자원순환센터 현장 견학’운영… 직접 보고 공감하는 소통 행보",
-      "자원순환정책과 / 이진영 (032-440-3582)"
-    ],
-    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015696940"
-  },
-  {
-    "repSeq": "DOM_0000000015696932",
-    "title": "명품 젓갈의 향연… ‘제18회 강화도 새우젓 축제’10월 9일 개막",
-    "date": "2026-10-06",
-    "dept": "식품산업과",
-    "id": "incheon-DOM_0000000015696932",
-    "region": "incheon",
-    "region_name": "인천광역시",
-    "nttNo": "DOM_0000000015696932",
-    "category": null,
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [
-      "명품 젓갈의 향연… ‘제18회 강화도 새우젓 축제’10월 9일 개막",
-      "명품 젓갈의 향연… ‘제18회 강화도 새우젓 축제’10월 9일 개막",
-      "식품산업과 / 손우정 (032-440-4883)"
-    ],
-    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015696932"
-  },
-  {
-    "repSeq": "DOM_0000000015696910",
-    "title": "인천시향 창단 60주년 피날레, 베토벤 '합창'으로 만나는 <2026 송년음악회>",
-    "date": "2026-10-06",
-    "dept": "문화예술회관",
-    "id": "incheon-DOM_0000000015696910",
-    "region": "incheon",
-    "region_name": "인천광역시",
-    "nttNo": "DOM_0000000015696910",
-    "category": null,
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [
-      "인천시향, 창단 60주년 기념 기획연주회 <2026 송년음악회> 티켓 오픈\r\n인천시립교향악단이 창단 60주년인 2026년의 피날레를 장식할 기획연주회 <2026 송년음악회>의 프로그램과 티켓 오픈 일정을 공개했다.\r\n \r\n이번 연주회는 오"
-    ],
-    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015696910"
-  },
-  {
-    "repSeq": "DOM_0000000015696903",
-    "title": "인천시, 부평정수장 밸브 교체 공사…수계전환으로 단수 없이 정상 공급",
-    "date": "2026-10-06",
-    "dept": "급수부",
-    "id": "incheon-DOM_0000000015696903",
-    "region": "incheon",
-    "region_name": "인천광역시",
-    "nttNo": "DOM_0000000015696903",
-    "category": null,
-    "importance_score": 15,
-    "importance": "낮음",
-    "summary": [
-      "인천시, 부평정수장 밸브 교체 공사…수계전환으로 단수 없이 정상 공급",
-      "인천시, 부평정수장 밸브 교체 공사…수계전환으로 단수 없이 정상 공급",
-      "급수부 / 홍종원 (032-720-2122)"
-    ],
-    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015696903"
-  },
-  {
-    "repSeq": "DOM_0000000015694199",
-    "title": "민선 9기 100일, 시민 100명에게 묻습니다",
-    "date": "2026-10-05",
-    "dept": "콘텐츠담당관",
-    "id": "incheon-DOM_0000000015694199",
-    "region": "incheon",
-    "region_name": "인천광역시",
-    "nttNo": "DOM_0000000015694199",
-    "category": null,
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [
-      "민선 9기 100일, 시민 100명에게 묻습니다",
-      "민선 9기 100일, 시민 100명에게 묻습니다",
-      "콘텐츠담당관 / 정경숙 (032-440-8302)"
-    ],
-    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015694199"
   }
 ]
