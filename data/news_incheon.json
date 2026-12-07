@@ -1,5 +1,43 @@
 [
   {
+    "repSeq": "DOM_0000000016160842",
+    "title": "인천시, 환경관리 우수기업 9개사 지정…자율적 환경관리 확산",
+    "date": "2026-12-07",
+    "dept": "대기보전과",
+    "id": "incheon-DOM_0000000016160842",
+    "region": "incheon",
+    "region_name": "인천광역시",
+    "nttNo": "DOM_0000000016160842",
+    "category": null,
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [
+      "인천시, 환경관리 우수기업 9개사 지정…자율적 환경관리 확산",
+      "인천시, 환경관리 우수기업 9개사 지정…자율적 환경관리 확산",
+      "대기보전과 / 박광우 (032-440-3422)"
+    ],
+    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016160842"
+  },
+  {
+    "repSeq": "DOM_0000000016159871",
+    "title": "인천시, 첫 공립 치매전담형 요양시설 ‘인천광역시립 치매요양원’개원",
+    "date": "2026-12-07",
+    "dept": "건강증진과",
+    "id": "incheon-DOM_0000000016159871",
+    "region": "incheon",
+    "region_name": "인천광역시",
+    "nttNo": "DOM_0000000016159871",
+    "category": null,
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [
+      "인천시, 첫 공립 치매전담형 요양시설 ‘인천광역시립 치매요양원’개원",
+      "인천시, 첫 공립 치매전담형 요양시설 ‘인천광역시립 치매요양원’개원",
+      "건강증진과 / 장신영 (032-440-2984)"
+    ],
+    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016159871"
+  },
+  {
     "repSeq": "DOM_0000000016157425",
     "title": "인천시, 주한인도대사 접견… 자매도시 교류·미래산업 협력 확대 논의",
     "date": "2026-12-07",
@@ -7466,43 +7504,5 @@
       "특별사법경찰과 / 김세미 (032-440-3373)"
     ],
     "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015762018"
-  },
-  {
-    "repSeq": "DOM_0000000015762011",
-    "title": "미래의 오케스트라 주역을 찾는다. 인천시립청소년교향악단 신규단원 모집",
-    "date": "2026-10-15",
-    "dept": "문화예술회관",
-    "id": "incheon-DOM_0000000015762011",
-    "region": "incheon",
-    "region_name": "인천광역시",
-    "nttNo": "DOM_0000000015762011",
-    "category": null,
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [
-      "미래의 오케스트라 주역을 찾는다. 인천시립청소년교향악단 신규단원 모집",
-      "미래의 오케스트라 주역을 찾는다. 인천시립청소년교향악단 신규단원 모집",
-      "문화예술회관 / 정수산나 (032-420-2736)"
-    ],
-    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015762011"
-  },
-  {
-    "repSeq": "DOM_0000000015759230",
-    "title": "제11회 인천사랑음악회, 시민과 희망의 하모니",
-    "date": "2026-10-14",
-    "dept": "시민협력과",
-    "id": "incheon-DOM_0000000015759230",
-    "region": "incheon",
-    "region_name": "인천광역시",
-    "nttNo": "DOM_0000000015759230",
-    "category": null,
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [
-      "제11회 인천사랑음악회, 시민과 희망의 하모니",
-      "제11회 인천사랑음악회, 시민과 희망의 하모니",
-      "시민협력과 / 조주령 (032-440-6572)"
-    ],
-    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015759230"
   }
 ]
