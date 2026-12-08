@@ -1,5 +1,117 @@
 [
   {
+    "repSeq": "DOM_0000000016165165",
+    "title": "인천시·카셰어링 3사, 이용 1건당 20원씩 모은 1,480만 원 이웃에 기부",
+    "date": "2026-12-08",
+    "dept": "교통정책과",
+    "id": "incheon-DOM_0000000016165165",
+    "region": "incheon",
+    "region_name": "인천광역시",
+    "nttNo": "DOM_0000000016165165",
+    "category": null,
+    "importance_score": 100,
+    "importance": "높음",
+    "summary": [
+      "인천시·카셰어링 3사, 이용 1건당 20원씩 모은 1,480만 원 이웃에 기부",
+      "인천시·카셰어링 3사, 이용 1건당 20원씩 모은 1,480만 원 이웃에 기부",
+      "교통정책과 / 변대훈 (032-440-3856)"
+    ],
+    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016165165"
+  },
+  {
+    "repSeq": "DOM_0000000016163852",
+    "title": "인천시 청년기업 해외 진출 지원, 수출·투자로 성과 이어져",
+    "date": "2026-12-08",
+    "dept": "공보담당관",
+    "id": "incheon-DOM_0000000016163852",
+    "region": "incheon",
+    "region_name": "인천광역시",
+    "nttNo": "DOM_0000000016163852",
+    "category": null,
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [
+      "인천시 청년기업 해외 진출 지원, 수출·투자로 성과 이어져",
+      "인천시 청년기업 해외 진출 지원, 수출·투자로 성과 이어져",
+      "공보담당관 / 김미현 (032-440-3075)"
+    ],
+    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016163852"
+  },
+  {
+    "repSeq": "DOM_0000000016163851",
+    "title": "인천시, 철도파업 대비 비상수송대책 가동",
+    "date": "2026-12-08",
+    "dept": "교통정책과",
+    "id": "incheon-DOM_0000000016163851",
+    "region": "incheon",
+    "region_name": "인천광역시",
+    "nttNo": "DOM_0000000016163851",
+    "category": null,
+    "importance_score": 120,
+    "importance": "높음",
+    "summary": [
+      "인천광역시(시장 박찬대)는 전국철도노동조합의 12월 10일 파업 예고에 따라 시민들의 교통불편을 최소화하기 위해 비상수송대책을 마련하고, 12월 9일부터 비상수송대책 상황실을 운영한다고 밝혔다.\r\n\r\n이번 대책은 경인선·수인선 열차 운행 차질에 대비해 버스 등 대체수송"
+    ],
+    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016163851"
+  },
+  {
+    "repSeq": "DOM_0000000016163850",
+    "title": "인천시, '봉수대길 왕길사거리 지하차도 설치공사' 9일 재개",
+    "date": "2026-12-08",
+    "dept": "토목부",
+    "id": "incheon-DOM_0000000016163850",
+    "region": "incheon",
+    "region_name": "인천광역시",
+    "nttNo": "DOM_0000000016163850",
+    "category": null,
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [
+      "인천시, '봉수대길 왕길사거리 지하차도 설치공사' 9일 재개",
+      "인천시, '봉수대길 왕길사거리 지하차도 설치공사' 9일 재개",
+      "토목부 / 손태현 (032-440-5163)"
+    ],
+    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016163850"
+  },
+  {
+    "repSeq": "DOM_0000000016163849",
+    "title": "인천시, 돌비늘백합 시험양식 앞두고 서식 환경별 생존 특성 확인",
+    "date": "2026-12-08",
+    "dept": "수산기술지원센터",
+    "id": "incheon-DOM_0000000016163849",
+    "region": "incheon",
+    "region_name": "인천광역시",
+    "nttNo": "DOM_0000000016163849",
+    "category": null,
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [
+      "인천시, 돌비늘백합 시험양식 앞두고 서식 환경별 생존 특성 확인",
+      "인천시, 돌비늘백합 시험양식 앞두고 서식 환경별 생존 특성 확인",
+      "수산기술지원센터 / 윤재호 (032-458-7467)"
+    ],
+    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016163849"
+  },
+  {
+    "repSeq": "DOM_0000000016163846",
+    "title": "인천 클래식 음악의 60년, 그 발자취를 만나다 인천시향 창단 60주년 기념 전시 <인천시립교향악단의 60년> 개최",
+    "date": "2026-12-08",
+    "dept": "문화예술회관",
+    "id": "incheon-DOM_0000000016163846",
+    "region": "incheon",
+    "region_name": "인천광역시",
+    "nttNo": "DOM_0000000016163846",
+    "category": null,
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [
+      "인천 클래식 음악의 60년, 그 발자취를 만나다 인천시향 창단 60주년 기념 전시 <인천시립교향악단의 60년> 개최",
+      "인천 클래식 음악의 60년, 그 발자취를 만나다 인천시향 창단 60주년 기념 전시 <인천시립교향악단의 60년> 개최",
+      "문화예술회관 / 정수산나 (032-420-2736)"
+    ],
+    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016163846"
+  },
+  {
     "repSeq": "DOM_0000000016160842",
     "title": "인천시, 환경관리 우수기업 9개사 지정…자율적 환경관리 확산",
     "date": "2026-12-07",
@@ -7390,119 +7502,5 @@
       "미래산업정책과 / 나성윤 (032-440-3282)"
     ],
     "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015765715"
-  },
-  {
-    "repSeq": "DOM_0000000015762354",
-    "title": "인천시, 훈맹정음 반포 100주년 맞아 송암 박두성 선생 선양·한글점자 활성화 추진",
-    "date": "2026-10-15",
-    "dept": "문화정책과",
-    "id": "incheon-DOM_0000000015762354",
-    "region": "incheon",
-    "region_name": "인천광역시",
-    "nttNo": "DOM_0000000015762354",
-    "category": null,
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [
-      "인천시, 훈맹정음 반포 100주년 맞아 송암 박두성 선생 선양·한글점자 활성화 추진",
-      "인천시, 훈맹정음 반포 100주년 맞아 송암 박두성 선생 선양·한글점자 활성화 추진",
-      "문화정책과 / 이유경 (032-440-4014)"
-    ],
-    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015762354"
-  },
-  {
-    "repSeq": "DOM_0000000015762346",
-    "title": "인천시, 청라하늘대교 품은 ‘2026 인천마라톤’11월 22일 개최",
-    "date": "2026-10-15",
-    "dept": "체육진흥과",
-    "id": "incheon-DOM_0000000015762346",
-    "region": "incheon",
-    "region_name": "인천광역시",
-    "nttNo": "DOM_0000000015762346",
-    "category": null,
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [
-      "인천시, 청라하늘대교 품은 ‘2026 인천마라톤’11월 22일 개최",
-      "인천시, 청라하늘대교 품은 ‘2026 인천마라톤’11월 22일 개최",
-      "체육진흥과 / 김계정 (032-440-4954)"
-    ],
-    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015762346"
-  },
-  {
-    "repSeq": "DOM_0000000015762327",
-    "title": "인천시,‘인천뮤지엄파크’시민 참여형 브랜드 개발 추진",
-    "date": "2026-10-15",
-    "dept": "문화기반과",
-    "id": "incheon-DOM_0000000015762327",
-    "region": "incheon",
-    "region_name": "인천광역시",
-    "nttNo": "DOM_0000000015762327",
-    "category": null,
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [
-      "인천시,‘인천뮤지엄파크’시민 참여형 브랜드 개발 추진",
-      "인천시,‘인천뮤지엄파크’시민 참여형 브랜드 개발 추진",
-      "문화기반과 / 김아림 (032-458-7244)"
-    ],
-    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015762327"
-  },
-  {
-    "repSeq": "DOM_0000000015762316",
-    "title": "인천시, 도시지역 시지정유산 보존지역 고도제한 완화 추진",
-    "date": "2026-10-15",
-    "dept": "문화유산과",
-    "id": "incheon-DOM_0000000015762316",
-    "region": "incheon",
-    "region_name": "인천광역시",
-    "nttNo": "DOM_0000000015762316",
-    "category": null,
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [
-      "인천시, 도시지역 시지정유산 보존지역 고도제한 완화 추진",
-      "인천시, 도시지역 시지정유산 보존지역 고도제한 완화 추진",
-      "문화유산과 / 변재성 (032-440-4032)"
-    ],
-    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015762316"
-  },
-  {
-    "repSeq": "DOM_0000000015762294",
-    "title": "인천펜타포트, 세계와 인천을 잇는 글로벌 축제로 자리매김",
-    "date": "2026-10-15",
-    "dept": "예술정책과",
-    "id": "incheon-DOM_0000000015762294",
-    "region": "incheon",
-    "region_name": "인천광역시",
-    "nttNo": "DOM_0000000015762294",
-    "category": null,
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [
-      "인천펜타포트, 세계와 인천을 잇는 글로벌 축제로 자리매김",
-      "인천펜타포트, 세계와 인천을 잇는 글로벌 축제로 자리매김",
-      "예술정책과 / 홍하나 (032-440-4112)"
-    ],
-    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015762294"
-  },
-  {
-    "repSeq": "DOM_0000000015762018",
-    "title": "인천시 특사경, 목재 가공업체 환경 불법행위 5곳 적발…엄정 수사 방침",
-    "date": "2026-10-15",
-    "dept": "특별사법경찰과",
-    "id": "incheon-DOM_0000000015762018",
-    "region": "incheon",
-    "region_name": "인천광역시",
-    "nttNo": "DOM_0000000015762018",
-    "category": null,
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [
-      "인천시 특사경, 목재 가공업체 환경 불법행위 5곳 적발…엄정 수사 방침",
-      "인천시 특사경, 목재 가공업체 환경 불법행위 5곳 적발…엄정 수사 방침",
-      "특별사법경찰과 / 김세미 (032-440-3373)"
-    ],
-    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015762018"
   }
 ]
