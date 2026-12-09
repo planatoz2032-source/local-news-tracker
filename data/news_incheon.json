@@ -1,5 +1,43 @@
 [
   {
+    "repSeq": "DOM_0000000016173036",
+    "title": "인천시,‘벤처 인천(Venture Incheon) 2026 대회’개최",
+    "date": "2026-12-09",
+    "dept": "미래산업정책과",
+    "id": "incheon-DOM_0000000016173036",
+    "region": "incheon",
+    "region_name": "인천광역시",
+    "nttNo": "DOM_0000000016173036",
+    "category": null,
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [
+      "인천시,‘벤처 인천(Venture Incheon) 2026 대회’개최",
+      "인천시,‘벤처 인천(Venture Incheon) 2026 대회’개최",
+      "미래산업정책과 / 최진섭 (032-440-4922)"
+    ],
+    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016173036"
+  },
+  {
+    "repSeq": "DOM_0000000016173032",
+    "title": "인천시 하수도,‘2026 공공기관 기후위기 적응대책’우수기관 표창 수상",
+    "date": "2026-12-09",
+    "dept": "하수과",
+    "id": "incheon-DOM_0000000016173032",
+    "region": "incheon",
+    "region_name": "인천광역시",
+    "nttNo": "DOM_0000000016173032",
+    "category": null,
+    "importance_score": 5,
+    "importance": "낮음",
+    "summary": [
+      "인천시 하수도,‘2026 공공기관 기후위기 적응대책’우수기관 표창 수상",
+      "인천시 하수도,‘2026 공공기관 기후위기 적응대책’우수기관 표창 수상",
+      "하수과 / 조성배 (032-440-3648)"
+    ],
+    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016173032"
+  },
+  {
     "repSeq": "DOM_0000000016171724",
     "title": "인천시,‘인공지능(AI) 커넥티비티 혁신도시’비전 제시…6세대 이동통신(6G) 실증 거점 제안",
     "date": "2026-12-09",
@@ -7464,41 +7502,5 @@
       "섬해양정책과 / 김윤지 (032-440-4847)"
     ],
     "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015769281"
-  },
-  {
-    "repSeq": "DOM_0000000015769276",
-    "title": "‘인천시,‘인천 영화 주간 2026’ 23일 개막 미래를 상상하는 시네마 축제 열린다",
-    "date": "2026-10-16",
-    "dept": "콘텐츠산업과",
-    "id": "incheon-DOM_0000000015769276",
-    "region": "incheon",
-    "region_name": "인천광역시",
-    "nttNo": "DOM_0000000015769276",
-    "category": null,
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [
-      "‘영화의 도시’ 인천이 올가을 미래 사회와 인간 관계의 의미를 깊이 있게 조명하는 다채로운 시네마 축제의 막을 올린다.\r\n\r\n인천광역시(시장 박찬대)가 주최하고 인천영상위원회가 주관하는‘인천 영화 주간 2026(INCHEON FILM WEEK 2026)’이 오는 10월"
-    ],
-    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015769276"
-  },
-  {
-    "repSeq": "DOM_0000000015769275",
-    "title": "세계를 매료시킬 인천의 울림… 2027 ACDA 향해 돛 올렸다 인천시립합창단, 2027 ACDA 초청 기념 연주회 성황리 마쳐",
-    "date": "2026-10-16",
-    "dept": "문화예술회관",
-    "id": "incheon-DOM_0000000015769275",
-    "region": "incheon",
-    "region_name": "인천광역시",
-    "nttNo": "DOM_0000000015769275",
-    "category": null,
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [
-      "세계를 매료시킬 인천의 울림… 2027 ACDA 향해 돛 올렸다 인천시립합창단, 2027 ACDA 초청 기념 연주회 성황리 마쳐",
-      "세계를 매료시킬 인천의 울림… 2027 ACDA 향해 돛 올렸다 인천시립합창단, 2027 ACDA 초청 기념 연주회 성황리 마쳐",
-      "문화예술회관 / 정수산나 (032-420-2736)"
-    ],
-    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015769275"
   }
 ]
