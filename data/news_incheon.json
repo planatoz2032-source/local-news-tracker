@@ -1,5 +1,153 @@
 [
   {
+    "repSeq": "DOM_0000000016185645",
+    "title": "인천시, 한파 취약계층 찾아 겨울철 안전 점검…방한용품 지원",
+    "date": "2026-12-10",
+    "dept": "자연재난과",
+    "id": "incheon-DOM_0000000016185645",
+    "region": "incheon",
+    "region_name": "인천광역시",
+    "nttNo": "DOM_0000000016185645",
+    "category": null,
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [
+      "인천시, 한파 취약계층 찾아 겨울철 안전 점검…방한용품 지원",
+      "인천시, 한파 취약계층 찾아 겨울철 안전 점검…방한용품 지원",
+      "자연재난과 / 박상국 (032-440-3355)"
+    ],
+    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016185645"
+  },
+  {
+    "repSeq": "DOM_0000000016183045",
+    "title": "인천시, '2026 대한민국 지방시대 엑스포'서  'ABC+E' 미래 비전 선보여",
+    "date": "2026-12-10",
+    "dept": "정책기획관",
+    "id": "incheon-DOM_0000000016183045",
+    "region": "incheon",
+    "region_name": "인천광역시",
+    "nttNo": "DOM_0000000016183045",
+    "category": null,
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [
+      "인천시, '2026 대한민국 지방시대 엑스포'서  'ABC+E' 미래 비전 선보여",
+      "인천시, '2026 대한민국 지방시대 엑스포'서  'ABC+E' 미래 비전 선보여",
+      "정책기획관 / 임지연 (032-440-2392)"
+    ],
+    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016183045"
+  },
+  {
+    "repSeq": "DOM_0000000016183043",
+    "title": "인천로봇랜드 첫 산업용지 분양 개시",
+    "date": "2026-12-10",
+    "dept": "첨단산업과",
+    "id": "incheon-DOM_0000000016183043",
+    "region": "incheon",
+    "region_name": "인천광역시",
+    "nttNo": "DOM_0000000016183043",
+    "category": null,
+    "importance_score": 15,
+    "importance": "낮음",
+    "summary": [
+      "인천로봇랜드 산업시설용지가 조성지역 지정 이후 처음으로 시장에 나오면서 수도권 로봇산업 거점 조성이 본격화된다.\r\n\r\n인천광역시(시장 박찬대)는 10일 서해구 청라동 100-60번지 일원 인천로봇랜드 도시첨단산업단지 내 산업시설용지 26개 필지(총 7만 1,543.8㎡"
+    ],
+    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016183043"
+  },
+  {
+    "repSeq": "DOM_0000000016177102",
+    "title": "인천시, 광역급행(M)버스 M6450·M6439·M6464번 추가 증차 운행",
+    "date": "2026-12-10",
+    "dept": "버스정책과",
+    "id": "incheon-DOM_0000000016177102",
+    "region": "incheon",
+    "region_name": "인천광역시",
+    "nttNo": "DOM_0000000016177102",
+    "category": null,
+    "importance_score": 115,
+    "importance": "높음",
+    "summary": [
+      "인천시, 광역급행(M)버스 M6450·M6439·M6464번 추가 증차 운행",
+      "인천시, 광역급행(M)버스 M6450·M6439·M6464번 추가 증차 운행",
+      "버스정책과 / 김성진 (032-440-3987)"
+    ],
+    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016177102"
+  },
+  {
+    "repSeq": "DOM_0000000016177086",
+    "title": "인천 연수구·계양구,‘그냥드림’우수 지자체 선정… 특별교부세 확보",
+    "date": "2026-12-10",
+    "dept": "복지정책과",
+    "id": "incheon-DOM_0000000016177086",
+    "region": "incheon",
+    "region_name": "인천광역시",
+    "nttNo": "DOM_0000000016177086",
+    "category": null,
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [
+      "인천 연수구·계양구,‘그냥드림’우수 지자체 선정… 특별교부세 확보",
+      "인천 연수구·계양구,‘그냥드림’우수 지자체 선정… 특별교부세 확보",
+      "복지정책과 / 정다운 (032-440-1548)"
+    ],
+    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016177086"
+  },
+  {
+    "repSeq": "DOM_0000000016177084",
+    "title": "인천시, 보건복지부 아동정책 평가 4관왕… 아동보호체계‘대상’",
+    "date": "2026-12-10",
+    "dept": "아동정책과",
+    "id": "incheon-DOM_0000000016177084",
+    "region": "incheon",
+    "region_name": "인천광역시",
+    "nttNo": "DOM_0000000016177084",
+    "category": null,
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [
+      "인천시, 보건복지부 아동정책 평가 4관왕… 아동보호체계‘대상’",
+      "인천시, 보건복지부 아동정책 평가 4관왕… 아동보호체계‘대상’",
+      "아동정책과 / 윤인숙 (032-440-2882)"
+    ],
+    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016177084"
+  },
+  {
+    "repSeq": "DOM_0000000016177083",
+    "title": "인천시, 44년 묵은 어업규제 완화…행안부 규제합리화 우수사례 수상",
+    "date": "2026-12-10",
+    "dept": "수산과",
+    "id": "incheon-DOM_0000000016177083",
+    "region": "incheon",
+    "region_name": "인천광역시",
+    "nttNo": "DOM_0000000016177083",
+    "category": null,
+    "importance_score": 15,
+    "importance": "낮음",
+    "summary": [
+      "오랜 기간 이어져 온 인천 앞바다의 야간조업과 항행 제한 규제를 현장 중심으로 풀어낸 인천시의 적극행정이 정부 평가에서 우수사례로 인정받았다.\r\n\r\n인천광역시(시장 박찬대)는 8일 대전 호텔 ICC에서 행정안전부 주관으로 열린 「2026년 지방규제합리화 우수사례 경진대"
+    ],
+    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016177083"
+  },
+  {
+    "repSeq": "DOM_0000000016177082",
+    "title": "인천시, 자체 개발‘도로 보수팩’특허 등록… 도로파임 복구 내구성 높여",
+    "date": "2026-12-10",
+    "dept": "철도과",
+    "id": "incheon-DOM_0000000016177082",
+    "region": "incheon",
+    "region_name": "인천광역시",
+    "nttNo": "DOM_0000000016177082",
+    "category": null,
+    "importance_score": 15,
+    "importance": "낮음",
+    "summary": [
+      "인천시, 자체 개발‘도로 보수팩’특허 등록… 도로파임 복구 내구성 높여",
+      "인천시, 자체 개발‘도로 보수팩’특허 등록… 도로파임 복구 내구성 높여",
+      "철도과 / 안영찬 (032-440-3894)"
+    ],
+    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016177082"
+  },
+  {
     "repSeq": "DOM_0000000016173036",
     "title": "인천시,‘벤처 인천(Venture Incheon) 2026 대회’개최",
     "date": "2026-12-09",
@@ -7352,155 +7500,5 @@
       "인천시가 공직 사회 내 자발적인 혁신 문화를 확산하고 시민이 체감할 수 있는 적극 행정 성과 창출에 속도를 낸다.\r\n\r\n인천광역시(시장 박찬대)는 오는 20일부터 23일까지 4일간 인천시청 본관에서 ‘2026 인천 혁신·적극행정 주간’"
     ],
     "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015777768"
-  },
-  {
-    "repSeq": "DOM_0000000015777757",
-    "title": "인천시, 4년 연속‘집중안전점검 우수기관’선정",
-    "date": "2026-10-19",
-    "dept": "안전상황실",
-    "id": "incheon-DOM_0000000015777757",
-    "region": "incheon",
-    "region_name": "인천광역시",
-    "nttNo": "DOM_0000000015777757",
-    "category": null,
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [
-      "인천시, 4년 연속‘집중안전점검 우수기관’선정",
-      "인천시, 4년 연속‘집중안전점검 우수기관’선정",
-      "안전상황실 / 김승완 (032-440-5752)"
-    ],
-    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015777757"
-  },
-  {
-    "repSeq": "DOM_0000000015777748",
-    "title": "인천시, 한국환경연구원(KEI)과 환경영향평가 전문 검토체계 구축",
-    "date": "2026-10-19",
-    "dept": "환경안전과",
-    "id": "incheon-DOM_0000000015777748",
-    "region": "incheon",
-    "region_name": "인천광역시",
-    "nttNo": "DOM_0000000015777748",
-    "category": null,
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [
-      "인천시, 한국환경연구원(KEI)과 환경영향평가 전문 검토체계 구축",
-      "인천시, 한국환경연구원(KEI)과 환경영향평가 전문 검토체계 구축",
-      "환경안전과 / 김영은 (032-440-3542)"
-    ],
-    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015777748"
-  },
-  {
-    "repSeq": "DOM_0000000015777741",
-    "title": "용현‧학익 1블록, 복합문화커뮤니티 주민설명회 개최",
-    "date": "2026-10-19",
-    "dept": "도시개발과",
-    "id": "incheon-DOM_0000000015777741",
-    "region": "incheon",
-    "region_name": "인천광역시",
-    "nttNo": "DOM_0000000015777741",
-    "category": null,
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [
-      "용현‧학익 1블록, 복합문화커뮤니티 주민설명회 개최",
-      "용현‧학익 1블록, 복합문화커뮤니티 주민설명회 개최",
-      "도시개발과 / 박정근 (032-440-4532)"
-    ],
-    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015777741"
-  },
-  {
-    "repSeq": "DOM_0000000015777719",
-    "title": "인천시,‘2026 배다리 책피움 한마당’개최, 헌책방 거리 가치 재조명",
-    "date": "2026-10-19",
-    "dept": "문화정책과",
-    "id": "incheon-DOM_0000000015777719",
-    "region": "incheon",
-    "region_name": "인천광역시",
-    "nttNo": "DOM_0000000015777719",
-    "category": null,
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [
-      "인천시가 배다리 헌책방 거리의 역사적 정서와 인문학적 자산을 활용해 지역 고유의 책 문화를 활성화하고 시민 친화적 문화공간 조성을 추진한다.\r\n\r\n인천광역시(시장 박찬대)는 오는 24일 오전 11시부터 오후 6시까지 인천 제물포구 금곡로에 위치한 배다리 헌책방 거리에서"
-    ],
-    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015777719"
-  },
-  {
-    "repSeq": "DOM_0000000015774817",
-    "title": "인천시,‘제10회 자율방범연합회 직무경진대회’개최, 민·관 협력치안 강화",
-    "date": "2026-10-18",
-    "dept": "자치경찰정책과",
-    "id": "incheon-DOM_0000000015774817",
-    "region": "incheon",
-    "region_name": "인천광역시",
-    "nttNo": "DOM_0000000015774817",
-    "category": null,
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [
-      "인천시,‘제10회 자율방범연합회 직무경진대회’개최, 민·관 협력치안 강화",
-      "인천시,‘제10회 자율방범연합회 직무경진대회’개최, 민·관 협력치안 강화",
-      "자치경찰정책과 / 권상욱 (032-458-7472)"
-    ],
-    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015774817"
-  },
-  {
-    "repSeq": "DOM_0000000015774816",
-    "title": "함께라서 기대되는 내일, 제23회 인천자활한마당 성료",
-    "date": "2026-10-18",
-    "dept": "복지정책과",
-    "id": "incheon-DOM_0000000015774816",
-    "region": "incheon",
-    "region_name": "인천광역시",
-    "nttNo": "DOM_0000000015774816",
-    "category": null,
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [
-      "함께라서 기대되는 내일, 제23회 인천자활한마당 성료",
-      "함께라서 기대되는 내일, 제23회 인천자활한마당 성료",
-      "복지정책과 / 엄광희 (032-440-2933)"
-    ],
-    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015774816"
-  },
-  {
-    "repSeq": "DOM_0000000015769996",
-    "title": "수도권광역급행철도(GTX) B노선 추가정거장 건설, 중앙투자심사 통과",
-    "date": "2026-10-16",
-    "dept": "철도과",
-    "id": "incheon-DOM_0000000015769996",
-    "region": "incheon",
-    "region_name": "인천광역시",
-    "nttNo": "DOM_0000000015769996",
-    "category": null,
-    "importance_score": 15,
-    "importance": "낮음",
-    "summary": [
-      "수도권광역급행철도(GTX) B노선 추가정거장 건설, 중앙투자심사 통과",
-      "수도권광역급행철도(GTX) B노선 추가정거장 건설, 중앙투자심사 통과",
-      "철도과 / 강진우 (032-440-3892)"
-    ],
-    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015769996"
-  },
-  {
-    "repSeq": "DOM_0000000015769281",
-    "title": "인천시, 크루즈 모항 입항 맞춤형 지원, 동북아 거점 도시 입지 다진다",
-    "date": "2026-10-16",
-    "dept": "섬해양정책과",
-    "id": "incheon-DOM_0000000015769281",
-    "region": "incheon",
-    "region_name": "인천광역시",
-    "nttNo": "DOM_0000000015769281",
-    "category": null,
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [
-      "인천시, 크루즈 모항 입항 맞춤형 지원, 동북아 거점 도시 입지 다진다",
-      "인천시, 크루즈 모항 입항 맞춤형 지원, 동북아 거점 도시 입지 다진다",
-      "섬해양정책과 / 김윤지 (032-440-4847)"
-    ],
-    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015769281"
   }
 ]
