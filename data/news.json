@@ -1,5 +1,19 @@
 [
   {
+    "nttNo": "472091",
+    "title": "(자료제공 )서울시장 사후동정 - 오세훈 시장. 12일(토) ‘2026 서울윈터페스티벌’ 통합 개막식 참석",
+    "id": "seoul-472091",
+    "region": "seoul",
+    "region_name": "서울특별시",
+    "dept": "대변인 언론담당관",
+    "date": "2026-12-12",
+    "category": "행정",
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [],
+    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=472091"
+  },
+  {
     "nttNo": "472046",
     "title": "수어로 맞이하는 식당, 이웃 만나는 카페… 서울시 '아름다운 동행가게' 2배로 늘어",
     "id": "seoul-472046",
@@ -5624,19 +5638,5 @@
     "importance": "낮음",
     "summary": [],
     "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=469560"
-  },
-  {
-    "nttNo": "469521",
-    "title": "5년간 768만 명 찾은 '잠수교 뚜벅뚜벅 축제' …보행전용교로 새출발",
-    "id": "seoul-469521",
-    "region": "seoul",
-    "region_name": "서울특별시",
-    "dept": "미래한강본부 미래한강본부",
-    "date": "2026-11-04",
-    "category": "환경",
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [],
-    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=469521"
   }
 ]
