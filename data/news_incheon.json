@@ -1,5 +1,24 @@
 [
   {
+    "repSeq": "DOM_0000000016240513",
+    "title": "인천시,‘2026 올해의 인천인 대상’시상",
+    "date": "2026-12-17",
+    "dept": "시민협력과",
+    "id": "incheon-DOM_0000000016240513",
+    "region": "incheon",
+    "region_name": "인천광역시",
+    "nttNo": "DOM_0000000016240513",
+    "category": null,
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [
+      "인천시,‘2026 올해의 인천인 대상’시상",
+      "인천시,‘2026 올해의 인천인 대상’시상",
+      "시민협력과 / 조주령 (032-440-6572)"
+    ],
+    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016240513"
+  },
+  {
     "repSeq": "DOM_0000000016238190",
     "title": "인천시, 수산정수사업소 고도정수처리시설 준공… 수돗물 품질 높인다",
     "date": "2026-12-17",
@@ -7463,24 +7482,5 @@
       "문화예술회관 / 정수산나 (032-420-2736)"
     ],
     "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015825701"
-  },
-  {
-    "repSeq": "DOM_0000000015823059",
-    "title": "인천시,‘2026 대한민국 사회관계망서비스(SNS) 대상’최우수상…시민 중심 소통 결실",
-    "date": "2026-10-26",
-    "dept": "홍보담당관",
-    "id": "incheon-DOM_0000000015823059",
-    "region": "incheon",
-    "region_name": "인천광역시",
-    "nttNo": "DOM_0000000015823059",
-    "category": null,
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [
-      "인천시,‘2026 대한민국 사회관계망서비스(SNS) 대상’최우수상…시민 중심 소통 결실",
-      "인천시,‘2026 대한민국 사회관계망서비스(SNS) 대상’최우수상…시민 중심 소통 결실",
-      "홍보담당관 / 유용현 (032-440-1613)"
-    ],
-    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015823059"
   }
 ]

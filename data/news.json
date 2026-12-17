@@ -1,5 +1,33 @@
 [
   {
+    "nttNo": "472425",
+    "title": "(자료제공) 서울시장 사후동정 - 오세훈 시장, 17일(목) 고립·은둔청년 부모특강 및 토크콘서트 참석",
+    "id": "seoul-472425",
+    "region": "seoul",
+    "region_name": "서울특별시",
+    "dept": "대변인 언론담당관",
+    "date": "2026-12-17",
+    "category": "행정",
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [],
+    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=472425"
+  },
+  {
+    "nttNo": "472381",
+    "title": "(엠바고17시) 취업부터 AI 창업·세계대회까지… 서울시 장학사업, 청소년·청년 2,800여 명의 성장 디딤돌",
+    "id": "seoul-472381",
+    "region": "seoul",
+    "region_name": "서울특별시",
+    "dept": "문의",
+    "date": "2026-12-17",
+    "category": null,
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [],
+    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=472381"
+  },
+  {
     "nttNo": "472380",
     "title": "서울시. _청년 AI 성장권_ 본격 추진… 청년 50만 명에 고성능 AI 1년 지원",
     "id": "seoul-472380",
@@ -5600,33 +5628,5 @@
     "importance": "높음",
     "summary": [],
     "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=470114"
-  },
-  {
-    "nttNo": "470113",
-    "title": "이웃 돕는 '동행일자리' 신청 더 간편해진다…서울시, 내년 상반기 6,500여 명 모집",
-    "id": "seoul-470113",
-    "region": "seoul",
-    "region_name": "서울특별시",
-    "dept": "경제실 일자리정책과",
-    "date": "2026-11-11",
-    "category": "경제",
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [],
-    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=470113"
-  },
-  {
-    "nttNo": "470111",
-    "title": "서울시, 적립 포인트 나눔으로 21개 아동복지시설에 희망을 전하다",
-    "id": "seoul-470111",
-    "region": "seoul",
-    "region_name": "서울특별시",
-    "dept": "재무국 재무과",
-    "date": "2026-11-11",
-    "category": "행정",
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [],
-    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=470111"
   }
 ]
