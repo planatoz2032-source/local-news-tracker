@@ -1,5 +1,19 @@
 [
   {
+    "nttNo": "472516",
+    "title": "(자료제공) 서울시장 사후동정 - 오세훈 시장 18일(금) 서울광장 스케이트장 개장식 참석",
+    "id": "seoul-472516",
+    "region": "seoul",
+    "region_name": "서울특별시",
+    "dept": "대변인 언론담당관",
+    "date": "2026-12-18",
+    "category": "행정",
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [],
+    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=472516"
+  },
+  {
     "nttNo": "472455",
     "title": "시민 상담이 제도 개선으로...120다산콜재단, 올해 서울시 규제출폐안 41건 중 31.7_ 발굴",
     "id": "seoul-472455",
@@ -5614,19 +5628,5 @@
     "importance": "낮음",
     "summary": [],
     "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=470224"
-  },
-  {
-    "nttNo": "470222",
-    "title": "스타트업·투자자 잇는 'Try Everything 2026'…현장 밋업 2배로 역대 최고 성과",
-    "id": "seoul-470222",
-    "region": "seoul",
-    "region_name": "서울특별시",
-    "dept": "경제실 창업정책과",
-    "date": "2026-11-12",
-    "category": "경제",
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [],
-    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=470222"
   }
 ]
