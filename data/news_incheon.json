@@ -1,5 +1,60 @@
 [
   {
+    "repSeq": "DOM_0000000016242823",
+    "title": "앰코테크놀로지코리아, 송도에 반도체 테스트동 준공",
+    "date": "2026-12-18",
+    "dept": "신성장산업유치과",
+    "id": "incheon-DOM_0000000016242823",
+    "region": "incheon",
+    "region_name": "인천광역시",
+    "nttNo": "DOM_0000000016242823",
+    "category": null,
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [
+      "앰코테크놀로지코리아, 송도에 반도체 테스트동 준공",
+      "앰코테크놀로지코리아, 송도에 반도체 테스트동 준공",
+      "신성장산업유치과 / 이의환 (032-453-7382)"
+    ],
+    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016242823"
+  },
+  {
+    "repSeq": "DOM_0000000016241805",
+    "title": "검단 드림로~원당대로 연결도로 21일 개통… 봉수대로 교통량 분산 기대",
+    "date": "2026-12-18",
+    "dept": "토목부",
+    "id": "incheon-DOM_0000000016241805",
+    "region": "incheon",
+    "region_name": "인천광역시",
+    "nttNo": "DOM_0000000016241805",
+    "category": null,
+    "importance_score": 130,
+    "importance": "높음",
+    "summary": [
+      "검단지역 간선도로를 남북으로 잇는 연결도로가 개통된다.\r\n\r\n인천광역시(시장 박찬대) 종합건설본부는 검단구 드림로와 원당대로를 연결하는 도로를 오는 21일 오전 11시부터 개통한다.\r\n\r\n개통 구간은 검단구 왕길동 64-17번지 일원으로 총연장 770m, 폭 16.5m"
+    ],
+    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016241805"
+  },
+  {
+    "repSeq": "DOM_0000000016241794",
+    "title": "인천광역시 종합건설본부, 제설차 길 터주기 캠페인「열어」추진",
+    "date": "2026-12-18",
+    "dept": "도로관리부",
+    "id": "incheon-DOM_0000000016241794",
+    "region": "incheon",
+    "region_name": "인천광역시",
+    "nttNo": "DOM_0000000016241794",
+    "category": null,
+    "importance_score": 100,
+    "importance": "높음",
+    "summary": [
+      "인천광역시 종합건설본부, 제설차 길 터주기 캠페인「열어」추진",
+      "인천광역시 종합건설본부, 제설차 길 터주기 캠페인「열어」추진",
+      "도로관리부 / 이석재 (032-440-5352)"
+    ],
+    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016241794"
+  },
+  {
     "repSeq": "DOM_0000000016240513",
     "title": "인천시,‘2026 올해의 인천인 대상’시상",
     "date": "2026-12-17",
@@ -7425,62 +7480,5 @@
       "아동정책과 / 허순남 (032-440-3496)"
     ],
     "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015827134"
-  },
-  {
-    "repSeq": "DOM_0000000015825719",
-    "title": "인천시,‘2026 인천일러스트코리아’개최, K-일러스트 한자리에",
-    "date": "2026-10-27",
-    "dept": "마이스산업과",
-    "id": "incheon-DOM_0000000015825719",
-    "region": "incheon",
-    "region_name": "인천광역시",
-    "nttNo": "DOM_0000000015825719",
-    "category": null,
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [
-      "인천시,‘2026 인천일러스트코리아’개최, K-일러스트 한자리에",
-      "인천시,‘2026 인천일러스트코리아’개최, K-일러스트 한자리에",
-      "마이스산업과 / 박봉화 (032-440-1507)"
-    ],
-    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015825719"
-  },
-  {
-    "repSeq": "DOM_0000000015825716",
-    "title": "전통 차문화의 멋과 예절을 만나다… 제27회 전국 인설 차문화전, 10월 31일 개최",
-    "date": "2026-10-27",
-    "dept": "문화유산과",
-    "id": "incheon-DOM_0000000015825716",
-    "region": "incheon",
-    "region_name": "인천광역시",
-    "nttNo": "DOM_0000000015825716",
-    "category": null,
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [
-      "전통 차문화의 멋과 예절을 만나다… 제27회 전국 인설 차문화전, 10월 31일 개최",
-      "전통 차문화의 멋과 예절을 만나다… 제27회 전국 인설 차문화전, 10월 31일 개최",
-      "문화유산과 / 박소영 (032-440-8082)"
-    ],
-    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015825716"
-  },
-  {
-    "repSeq": "DOM_0000000015825701",
-    "title": "음악과 이야기가 흐르는 지적인 겨울밤…인천시향, 기획연주회 <실내악 콘서트 Ⅲ> 개최",
-    "date": "2026-10-27",
-    "dept": "문화예술회관",
-    "id": "incheon-DOM_0000000015825701",
-    "region": "incheon",
-    "region_name": "인천광역시",
-    "nttNo": "DOM_0000000015825701",
-    "category": null,
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [
-      "음악과 이야기가 흐르는 지적인 겨울밤…인천시향, 기획연주회 <실내악 콘서트 Ⅲ> 개최",
-      "음악과 이야기가 흐르는 지적인 겨울밤…인천시향, 기획연주회 <실내악 콘서트 Ⅲ> 개최",
-      "문화예술회관 / 정수산나 (032-420-2736)"
-    ],
-    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015825701"
   }
 ]
