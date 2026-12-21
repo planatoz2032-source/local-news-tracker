@@ -1,5 +1,47 @@
 [
   {
+    "nttNo": "472651",
+    "title": "(엠바고14시) 서울시, 생활폐기물 하루 32톤 줄였다…내년엔 기업까지＇폐기물 다이어트＇확대",
+    "id": "seoul-472651",
+    "region": "seoul",
+    "region_name": "서울특별시",
+    "dept": "기후환경본부 기후환경정책과",
+    "date": "2026-12-21",
+    "category": "환경",
+    "importance_score": 5,
+    "importance": "낮음",
+    "summary": [],
+    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=472651"
+  },
+  {
+    "nttNo": "472649",
+    "title": "(엠바고15시) 서울시, 'AI 다음 먹거리' 양자기술에 내년 143억 원 투입…산업현장 적용 본격화",
+    "id": "seoul-472649",
+    "region": "seoul",
+    "region_name": "서울특별시",
+    "dept": "경제실 AI전략산업과",
+    "date": "2026-12-21",
+    "category": "경제",
+    "importance_score": 5,
+    "importance": "낮음",
+    "summary": [],
+    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=472649"
+  },
+  {
+    "nttNo": "472645",
+    "title": "(자료제공) 예년보다 포근한 겨울…서울시, 한강 눈썰매장 개장 12월 31일로 연기",
+    "id": "seoul-472645",
+    "region": "seoul",
+    "region_name": "서울특별시",
+    "dept": "미래한강본부 미래한강본부",
+    "date": "2026-12-21",
+    "category": "환경",
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [],
+    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=472645"
+  },
+  {
     "nttNo": "472610",
     "title": "더 풍성해진 '한강 크리스마스 마켓' 이브날 개막… 12m 대형 트리·회전목마 선보여",
     "id": "seoul-472610",
@@ -5583,47 +5625,5 @@
     "importance": "낮음",
     "summary": [],
     "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=470412"
-  },
-  {
-    "nttNo": "470411",
-    "title": "서울시, 11.19. 수능일 수험생들을 위해 전방위적 교통지원",
-    "id": "seoul-470411",
-    "region": "seoul",
-    "region_name": "서울특별시",
-    "dept": "교통실 교통정책과",
-    "date": "2026-11-16",
-    "category": "교통",
-    "importance_score": 115,
-    "importance": "높음",
-    "summary": [],
-    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=470411"
-  },
-  {
-    "nttNo": "470410",
-    "title": "겨울철 영유아 노로바이러스 주의보…서울시, 어린이집 감염 예방 강화",
-    "id": "seoul-470410",
-    "region": "seoul",
-    "region_name": "서울특별시",
-    "dept": "시민건강국 감염병관리과",
-    "date": "2026-11-16",
-    "category": "복지",
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [],
-    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=470410"
-  },
-  {
-    "nttNo": "470409",
-    "title": "서울런 우수 멘토 대학생 50명에 장학금 100만 원씩…서울선순환인재장학금 장학생 선발",
-    "id": "seoul-470409",
-    "region": "seoul",
-    "region_name": "서울특별시",
-    "dept": "서울미래인재재단 서울미래인재재단",
-    "date": "2026-11-16",
-    "category": null,
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [],
-    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=470409"
   }
 ]
