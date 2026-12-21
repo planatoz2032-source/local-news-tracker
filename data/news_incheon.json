@@ -1,5 +1,41 @@
 [
   {
+    "repSeq": "DOM_0000000016251181",
+    "title": "인천시, 2026년 하반기‘적극행정 우수공무원’표창",
+    "date": "2026-12-21",
+    "dept": "혁신기획담당관",
+    "id": "incheon-DOM_0000000016251181",
+    "region": "incheon",
+    "region_name": "인천광역시",
+    "nttNo": "DOM_0000000016251181",
+    "category": null,
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [
+      "인천시, 2026년 하반기‘적극행정 우수공무원’표창",
+      "인천시, 2026년 하반기‘적극행정 우수공무원’표창",
+      "혁신기획담당관 / 김진주 (032-440-1632)"
+    ],
+    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016251181"
+  },
+  {
+    "repSeq": "DOM_0000000016251178",
+    "title": "인천시, 굿네이버스로부터 보훈가족 김장김치 1,700박스 전달받아",
+    "date": "2026-12-21",
+    "dept": "보훈정책과",
+    "id": "incheon-DOM_0000000016251178",
+    "region": "incheon",
+    "region_name": "인천광역시",
+    "nttNo": "DOM_0000000016251178",
+    "category": null,
+    "importance_score": 115,
+    "importance": "높음",
+    "summary": [
+      "인천시가 연말을 맞아 보훈가족에게 김장김치를 전하며 나눔 활동을 이어간다.\r\n\r\n인천광역시(시장 박찬대)는 21일 시청 대접견실에서 굿네이버스 인천사업본부·인천지역후원회로부터 김장김치 1,700박스(약 4천5백만 원 상당)를 전달받았다.\r\n\r\n전달식에는 박찬대 인천시장"
+    ],
+    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016251178"
+  },
+  {
     "repSeq": "DOM_0000000016249497",
     "title": "인천시,‘2026 시민참여 대토론회’열어… 2027년 시정 방향 논의",
     "date": "2026-12-20",
@@ -7438,43 +7474,5 @@
       "전시교육부 / 이현아 (032-440-6732)"
     ],
     "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015850946"
-  },
-  {
-    "repSeq": "DOM_0000000015848947",
-    "title": "인천시,‘공무원 드론 촬영기법 경진대회’개최",
-    "date": "2026-10-28",
-    "dept": "토지정보과",
-    "id": "incheon-DOM_0000000015848947",
-    "region": "incheon",
-    "region_name": "인천광역시",
-    "nttNo": "DOM_0000000015848947",
-    "category": null,
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [
-      "인천시,‘공무원 드론 촬영기법 경진대회’개최",
-      "인천시,‘공무원 드론 촬영기법 경진대회’개최",
-      "토지정보과 / 이승배 (032-440-4553)"
-    ],
-    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015848947"
-  },
-  {
-    "repSeq": "DOM_0000000015848946",
-    "title": "인천시, 美 서던캘리포니아대·켈프 아크와 해조류·블루카본 국제 공동연구 협약",
-    "date": "2026-10-28",
-    "dept": "수산자원연구소",
-    "id": "incheon-DOM_0000000015848946",
-    "region": "incheon",
-    "region_name": "인천광역시",
-    "nttNo": "DOM_0000000015848946",
-    "category": null,
-    "importance_score": 15,
-    "importance": "낮음",
-    "summary": [
-      "인천시, 美 서던캘리포니아대·켈프 아크와 해조류·블루카본 국제 공동연구 협약",
-      "인천시, 美 서던캘리포니아대·켈프 아크와 해조류·블루카본 국제 공동연구 협약",
-      "수산자원연구소 / 김동우 (032-440-6424)"
-    ],
-    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015848946"
   }
 ]
