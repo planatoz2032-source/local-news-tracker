@@ -1,5 +1,43 @@
 [
   {
+    "repSeq": "DOM_0000000016263279",
+    "title": "인천시, 정부 복합돔 유치 총력… 범시민 서명운동 전개",
+    "date": "2026-12-22",
+    "dept": "문학혁신과",
+    "id": "incheon-DOM_0000000016263279",
+    "region": "incheon",
+    "region_name": "인천광역시",
+    "nttNo": "DOM_0000000016263279",
+    "category": null,
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [
+      "인천시, 정부 복합돔 유치 총력… 범시민 서명운동 전개",
+      "인천시, 정부 복합돔 유치 총력… 범시민 서명운동 전개",
+      "문학혁신과 / 김경선 (032-458-7332)"
+    ],
+    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016263279"
+  },
+  {
+    "repSeq": "DOM_0000000016263250",
+    "title": "인천시 공공기관 워크숍, 성과를 나누고 혁신으로 잇다",
+    "date": "2026-12-22",
+    "dept": "재정담당관",
+    "id": "incheon-DOM_0000000016263250",
+    "region": "incheon",
+    "region_name": "인천광역시",
+    "nttNo": "DOM_0000000016263250",
+    "category": null,
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [
+      "인천시 공공기관 워크숍, 성과를 나누고 혁신으로 잇다",
+      "인천시 공공기관 워크숍, 성과를 나누고 혁신으로 잇다",
+      "재정담당관 / 김은비 (032-440-1695)"
+    ],
+    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016263250"
+  },
+  {
     "repSeq": "DOM_0000000016260960",
     "title": "개항 143년 만에 시민 품으로… 인천항 내항 1·8부두 재개발 착공식 열려",
     "date": "2026-12-22",
@@ -7442,41 +7480,5 @@
       "건강증진과 / 장신영 (032-440-2984)"
     ],
     "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015854011"
-  },
-  {
-    "repSeq": "DOM_0000000015854009",
-    "title": "“K-창업 열풍, 아시아로” 인천 청년 창업가,베트남․일본서 글로벌 파트너 발굴",
-    "date": "2026-10-29",
-    "dept": "미래산업정책과",
-    "id": "incheon-DOM_0000000015854009",
-    "region": "incheon",
-    "region_name": "인천광역시",
-    "nttNo": "DOM_0000000015854009",
-    "category": null,
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [
-      "인천시가 지역 유망 청년 스타트업의 글로벌 경쟁력을 키우고 해외 시장 진출과 투자 유치를 위한 다각적인 지원에 나섰다.\r\n\r\n인천광역시(시장 박찬대)와 인천창조경제혁신센터는 ‘청년 해외진출기지 지원 사업(이하 청진기 사업)’의 일환으로 지역 유망 청년 창업기업 10개사"
-    ],
-    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015854009"
-  },
-  {
-    "repSeq": "DOM_0000000015854005",
-    "title": "인천시, 대기질 개선 연구성과 공유… 지역 맞춤형 대기관리 해법 모색",
-    "date": "2026-10-29",
-    "dept": "대기보전과",
-    "id": "incheon-DOM_0000000015854005",
-    "region": "incheon",
-    "region_name": "인천광역시",
-    "nttNo": "DOM_0000000015854005",
-    "category": null,
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [
-      "인천시, 대기질 개선 연구성과 공유… 지역 맞춤형 대기관리 해법 모색",
-      "인천시, 대기질 개선 연구성과 공유… 지역 맞춤형 대기관리 해법 모색",
-      "대기보전과 / 김미아 (032-440-3502)"
-    ],
-    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015854005"
   }
 ]
