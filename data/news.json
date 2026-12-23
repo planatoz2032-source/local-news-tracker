@@ -1,5 +1,33 @@
 [
   {
+    "nttNo": "472818",
+    "title": "(자료제공) 서울시, ’27년 상반기 4급 이상 간부 전보 시행",
+    "id": "seoul-472818",
+    "region": "seoul",
+    "region_name": "서울특별시",
+    "dept": "행정국 인사과",
+    "date": "2026-12-23",
+    "category": "행정",
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [],
+    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=472818"
+  },
+  {
+    "nttNo": "472816",
+    "title": "서울시, 건설공사장 동영상 기록관리 우수사례 발표 및 시장표창 수여식 개최",
+    "id": "seoul-472816",
+    "region": "seoul",
+    "region_name": "서울특별시",
+    "dept": "건설기술정책관 지역건축안전센터",
+    "date": "2026-12-23",
+    "category": "주택",
+    "importance_score": 105,
+    "importance": "높음",
+    "summary": [],
+    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=472816"
+  },
+  {
     "nttNo": "472796",
     "title": "(엠바고10시)(석간) 서울시, 내년 통합돌봄 예산 162% 늘린다… 25개 자치구 돌봄 격차 해소",
     "id": "seoul-472796",
@@ -5592,33 +5620,5 @@
     "importance": "낮음",
     "summary": [],
     "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=470610"
-  },
-  {
-    "nttNo": "470607",
-    "title": "(보도참고자료) 이크루즈가 공동출자 의무를 미이행했음에도 패널티 없이 특혜를 준 거 아닌지 이크루즈가 손실 부담 없이 이익만 가져가는 구조 아닌지(261118 목소영의원 질의 관련)",
-    "id": "seoul-470607",
-    "region": "seoul",
-    "region_name": "서울특별시",
-    "dept": "미래한강본부 미래한강본부",
-    "date": "2026-11-18",
-    "category": "환경",
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [],
-    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=470607"
-  },
-  {
-    "nttNo": "470606",
-    "title": "(보도참고자료) '25.10.2 감사원 감사 청구 당시 청구서를 부실하게 작성해 각하를 유도한 것 아닌지 (261118, 박유진 의원 시정질의)",
-    "id": "seoul-470606",
-    "region": "seoul",
-    "region_name": "서울특별시",
-    "dept": "감사위원회 감사위원회",
-    "date": "2026-11-18",
-    "category": "행정",
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [],
-    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=470606"
   }
 ]
