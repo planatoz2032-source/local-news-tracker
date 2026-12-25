@@ -1,5 +1,19 @@
 [
   {
+    "nttNo": "472908",
+    "title": "(자료제공) 서울의 밤이 시민의 마음을 사로잡았다… 달라진 '서울시 10대 뉴스'",
+    "id": "seoul-472908",
+    "region": "seoul",
+    "region_name": "서울특별시",
+    "dept": "홍보기획관 홍보담당관",
+    "date": "2026-12-25",
+    "category": "행정",
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [],
+    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=472908"
+  },
+  {
     "nttNo": "472886",
     "title": "(자료제공) 성탄절 연휴 영하 13도 강추위 예보… 오 시장, 취약계층 보호·시민 안전관리 철저 지시",
     "id": "seoul-472886",
@@ -5606,19 +5620,5 @@
     "importance": "낮음",
     "summary": [],
     "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=470683"
-  },
-  {
-    "nttNo": "470682",
-    "title": "서울시청 하늘전망대 올겨울 매일 야간 개방… 성탄전야·연말엔 자정까지",
-    "id": "seoul-470682",
-    "region": "seoul",
-    "region_name": "서울특별시",
-    "dept": "행정국 총무과",
-    "date": "2026-11-19",
-    "category": "행정",
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [],
-    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=470682"
   }
 ]
