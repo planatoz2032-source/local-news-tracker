@@ -1,5 +1,19 @@
 [
   {
+    "nttNo": "472949",
+    "title": "(보도참고자료) 서울시 한파 일일상황보고(12.26. 주간)",
+    "id": "seoul-472949",
+    "region": "seoul",
+    "region_name": "서울특별시",
+    "dept": "재난안전실 재난안전예방과",
+    "date": "2026-12-26",
+    "category": "안전",
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [],
+    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=472949"
+  },
+  {
     "nttNo": "472945",
     "title": "(보도참고자료) 서울시 한파 일일상황보고(12.25~26. 야간)",
     "id": "seoul-472945",
@@ -5613,19 +5627,5 @@
     "importance": "높음",
     "summary": [],
     "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=470845"
-  },
-  {
-    "nttNo": "470803",
-    "title": "(대변인 입장문) 기준은 뒤집고 개발사업은 가로막는 국가유산청의 폭력적 행정, 즉각 중단하십시오",
-    "id": "seoul-470803",
-    "region": "seoul",
-    "region_name": "서울특별시",
-    "dept": "대변인 언론담당관",
-    "date": "2026-11-20",
-    "category": "행정",
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [],
-    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=470803"
   }
 ]
