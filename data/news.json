@@ -1,5 +1,19 @@
 [
   {
+    "nttNo": "472945",
+    "title": "(보도참고자료) 서울시 한파 일일상황보고(12.25~26. 야간)",
+    "id": "seoul-472945",
+    "region": "seoul",
+    "region_name": "서울특별시",
+    "dept": "재난안전실 재난안전예방과",
+    "date": "2026-12-26",
+    "category": "안전",
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [],
+    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=472945"
+  },
+  {
     "nttNo": "472935",
     "title": "(자료제공) 오세훈 시장, 송파구 화재 피해 주민 긴급구호·주거 안정에 만전 당부",
     "id": "seoul-472935",
@@ -5613,19 +5627,5 @@
     "importance": "낮음",
     "summary": [],
     "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=470803"
-  },
-  {
-    "nttNo": "470795",
-    "title": "(자료제공) 서울시장 사후동정 - 오세훈 시장 20일(금) 오후, ‘사랑의 희망박스 박싱데이’ 참석",
-    "id": "seoul-470795",
-    "region": "seoul",
-    "region_name": "서울특별시",
-    "dept": "대변인 언론담당관",
-    "date": "2026-11-20",
-    "category": "행정",
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [],
-    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=470795"
   }
 ]
