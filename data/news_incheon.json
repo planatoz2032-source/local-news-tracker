@@ -1,5 +1,136 @@
 [
   {
+    "repSeq": "DOM_0000000016285292",
+    "title": "인천시, 대설 총력 대응... 인력 600여 명, 장비 205대 투입",
+    "date": "2026-12-27",
+    "dept": "자연재난과",
+    "id": "incheon-DOM_0000000016285292",
+    "region": "incheon",
+    "region_name": "인천광역시",
+    "nttNo": "DOM_0000000016285292",
+    "category": null,
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [
+      "인천시, 대설 총력 대응... 인력 600여 명, 장비 205대 투입",
+      "인천시, 대설 총력 대응... 인력 600여 명, 장비 205대 투입",
+      "자연재난과 / 류효정 (032-440-3364)"
+    ],
+    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016285292"
+  },
+  {
+    "repSeq": "DOM_0000000016285154",
+    "title": "인천시 특사경, 가좌하수처리구역 내 불법 폐수배출업소 9곳 적발",
+    "date": "2026-12-27",
+    "dept": "특별사법경찰과",
+    "id": "incheon-DOM_0000000016285154",
+    "region": "incheon",
+    "region_name": "인천광역시",
+    "nttNo": "DOM_0000000016285154",
+    "category": null,
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [
+      "인천시 특사경, 가좌하수처리구역 내 불법 폐수배출업소 9곳 적발",
+      "인천시 특사경, 가좌하수처리구역 내 불법 폐수배출업소 9곳 적발",
+      "특별사법경찰과 / 박효주 (032-440-3373)"
+    ],
+    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016285154"
+  },
+  {
+    "repSeq": "DOM_0000000016285145",
+    "title": "인천시, 11월 주택 매매가 하락 전환… 전·월세는 상승세 지속",
+    "date": "2026-12-27",
+    "dept": "토지정보과",
+    "id": "incheon-DOM_0000000016285145",
+    "region": "incheon",
+    "region_name": "인천광역시",
+    "nttNo": "DOM_0000000016285145",
+    "category": null,
+    "importance_score": 115,
+    "importance": "높음",
+    "summary": [
+      "인천시, 11월 주택 매매가 하락 전환… 전·월세는 상승세 지속",
+      "인천시, 11월 주택 매매가 하락 전환… 전·월세는 상승세 지속",
+      "토지정보과 / 김유리 (032-440-4589)"
+    ],
+    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016285145"
+  },
+  {
+    "repSeq": "DOM_0000000016285144",
+    "title": "세계의 차이를 잇고, 내일의 해법을 만드는 도시 인천 인천시 영문소식지「인천나우」통권 102호 발간",
+    "date": "2026-12-27",
+    "dept": "콘텐츠담당관",
+    "id": "incheon-DOM_0000000016285144",
+    "region": "incheon",
+    "region_name": "인천광역시",
+    "nttNo": "DOM_0000000016285144",
+    "category": null,
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [
+      "세계의 차이를 잇고, 내일의 해법을 만드는 도시 인천 인천시 영문소식지「인천나우」통권 102호 발간",
+      "세계의 차이를 잇고, 내일의 해법을 만드는 도시 인천 인천시 영문소식지「인천나우」통권 102호 발간",
+      "콘텐츠담당관 / 이혜정 (032-440-8303)"
+    ],
+    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016285144"
+  },
+  {
+    "repSeq": "DOM_0000000016285143",
+    "title": "인천시, 시·군·구·유관기관과 건축정책 공유…새해 발전 방향 모색",
+    "date": "2026-12-27",
+    "dept": "건축과",
+    "id": "incheon-DOM_0000000016285143",
+    "region": "incheon",
+    "region_name": "인천광역시",
+    "nttNo": "DOM_0000000016285143",
+    "category": null,
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [
+      "인천시, 시·군·구·유관기관과 건축정책 공유…새해 발전 방향 모색",
+      "인천시, 시·군·구·유관기관과 건축정책 공유…새해 발전 방향 모색",
+      "건축과 / 김인미 (032-440-4722)"
+    ],
+    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016285143"
+  },
+  {
+    "repSeq": "DOM_0000000016285142",
+    "title": "인천시, ‘2025년 대기질 평가보고서’ 발간…주요 오염물질 농도 전반적 안정세",
+    "date": "2026-12-27",
+    "dept": "대기평가과",
+    "id": "incheon-DOM_0000000016285142",
+    "region": "incheon",
+    "region_name": "인천광역시",
+    "nttNo": "DOM_0000000016285142",
+    "category": null,
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [
+      "인천시, ‘2025년 대기질 평가보고서’ 발간…주요 오염물질 농도 전반적 안정세",
+      "인천시, ‘2025년 대기질 평가보고서’ 발간…주요 오염물질 농도 전반적 안정세",
+      "대기평가과 / 김지원 (032-440-5587)"
+    ],
+    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016285142"
+  },
+  {
+    "repSeq": "DOM_0000000016285141",
+    "title": "인천시, 행안부 지방물가 안정 관리 평가 3년 연속 ‘최우수’",
+    "date": "2026-12-27",
+    "dept": "경제정책과",
+    "id": "incheon-DOM_0000000016285141",
+    "region": "incheon",
+    "region_name": "인천광역시",
+    "nttNo": "DOM_0000000016285141",
+    "category": null,
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [
+      "공공요금 동결과 착한가격업소 지원 등 인천시의 물가 관리가 3년 연속 정부로부터 최고 평가를 받았다.\r\n\r\n인천광역시(시장 박찬대)는 행정안전부가 주관한 ‘2026년 지방물가 안정 관리 평가’에서 특·광역시 가운데 최고 등급인 S등급을 받아 ‘최우수’ 기관에 선정됐다고"
+    ],
+    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016285141"
+  },
+  {
     "repSeq": "DOM_0000000016280513",
     "title": "인천시, 글로벌 명문‘젠지 이스포츠’유치 협약…문화·콘텐츠(C) 거점 조성 본격화",
     "date": "2026-12-24",
@@ -7343,134 +7474,5 @@
       "홍보담당관 / 안나름 (032-440-3082)"
     ],
     "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015868743"
-  },
-  {
-    "repSeq": "DOM_0000000015868742",
-    "title": "인천시,‘2026 인천역사문화둘레길 축제’개최, 걷기 문화 확산",
-    "date": "2026-11-01",
-    "dept": "녹지정책과",
-    "id": "incheon-DOM_0000000015868742",
-    "region": "incheon",
-    "region_name": "인천광역시",
-    "nttNo": "DOM_0000000015868742",
-    "category": null,
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [
-      "인천시,‘2026 인천역사문화둘레길 축제’개최, 걷기 문화 확산",
-      "인천시,‘2026 인천역사문화둘레길 축제’개최, 걷기 문화 확산",
-      "녹지정책과 / 이경수 (032-440-3679)"
-    ],
-    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015868742"
-  },
-  {
-    "repSeq": "DOM_0000000015865100",
-    "title": "인천시·청년재단, 청년 정착·성장 지원 협력, 전주기 지원 생태계 구축",
-    "date": "2026-10-30",
-    "dept": "청년정책담당관",
-    "id": "incheon-DOM_0000000015865100",
-    "region": "incheon",
-    "region_name": "인천광역시",
-    "nttNo": "DOM_0000000015865100",
-    "category": null,
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [
-      "인천시·청년재단, 청년 정착·성장 지원 협력, 전주기 지원 생태계 구축",
-      "인천시·청년재단, 청년 정착·성장 지원 협력, 전주기 지원 생태계 구축",
-      "청년정책담당관 / 한정환 (032-440-4172)"
-    ],
-    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015865100"
-  },
-  {
-    "repSeq": "DOM_0000000015865088",
-    "title": "인천시,‘인천 귀어학교’제9기 교육 수료식 개최",
-    "date": "2026-10-30",
-    "dept": "수산기술지원센터",
-    "id": "incheon-DOM_0000000015865088",
-    "region": "incheon",
-    "region_name": "인천광역시",
-    "nttNo": "DOM_0000000015865088",
-    "category": null,
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [
-      "인천시,‘인천 귀어학교’제9기 교육 수료식 개최",
-      "인천시,‘인천 귀어학교’제9기 교육 수료식 개최",
-      "수산기술지원센터 / 황규원 (032-458-7463)"
-    ],
-    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015865088"
-  },
-  {
-    "repSeq": "DOM_0000000015865078",
-    "title": "인천시, 남동 문화선도산단 총괄기획가 위촉…사업 추진 본격화",
-    "date": "2026-10-30",
-    "dept": "산업입지과",
-    "id": "incheon-DOM_0000000015865078",
-    "region": "incheon",
-    "region_name": "인천광역시",
-    "nttNo": "DOM_0000000015865078",
-    "category": null,
-    "importance_score": 5,
-    "importance": "낮음",
-    "summary": [
-      "인천시가 생산 중심의 노후 산업단지를 문화와 생태가 어우러진 사람 중심의 복합 산업문화거점으로 조성하기 위한 발걸음을 본격화한다.\r\n\r\n인천광역시(시장 박찬대)는 30일 시청 대접견실에서 ‘남동 문화선도산단 총괄기획가 위촉식’을 열고, 신일기 인천가톨릭대학교 교수를 총"
-    ],
-    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015865078"
-  },
-  {
-    "repSeq": "DOM_0000000015865020",
-    "title": "인천시, 보건복지부‘지역사회보장계획 평가’ 최우수상… 2년 연속 성과",
-    "date": "2026-10-30",
-    "dept": "복지정책과",
-    "id": "incheon-DOM_0000000015865020",
-    "region": "incheon",
-    "region_name": "인천광역시",
-    "nttNo": "DOM_0000000015865020",
-    "category": null,
-    "importance_score": 5,
-    "importance": "낮음",
-    "summary": [
-      "인천시, 보건복지부‘지역사회보장계획 평가’ 최우수상… 2년 연속 성과",
-      "인천시, 보건복지부‘지역사회보장계획 평가’ 최우수상… 2년 연속 성과",
-      "복지정책과 / 전경환 (032-440-2912)"
-    ],
-    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015865020"
-  },
-  {
-    "repSeq": "DOM_0000000015865002",
-    "title": "인천시-울산시, 수소·액화천연가스(LNG) 산업 상생협력 맞손",
-    "date": "2026-10-30",
-    "dept": "신재생에너지과",
-    "id": "incheon-DOM_0000000015865002",
-    "region": "incheon",
-    "region_name": "인천광역시",
-    "nttNo": "DOM_0000000015865002",
-    "category": null,
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [
-      "인천시가 에너지 거점 도시인 울산시와 손잡고 차세대 친환경 에너지 산업 생태계 구축과 지역 산업 경쟁력 강화에 나섰다.\r\n\r\n인천광역시(시장 박찬대)는 30일 오후 시청 접견실에서 울산광역시(시장 김상욱)와 ‘수소·액화천연가스(LNG)산업 상생협력 업무협약’을 체결했다"
-    ],
-    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015865002"
-  },
-  {
-    "repSeq": "DOM_0000000015864975",
-    "title": "‘인천뮤지엄파크’브랜드, 시민과 함께 발전 방향 모색",
-    "date": "2026-10-30",
-    "dept": "문화기반과",
-    "id": "incheon-DOM_0000000015864975",
-    "region": "incheon",
-    "region_name": "인천광역시",
-    "nttNo": "DOM_0000000015864975",
-    "category": null,
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [
-      "‘인천뮤지엄파크’브랜드, 시민과 함께 발전 방향 모색",
-      "‘인천뮤지엄파크’브랜드, 시민과 함께 발전 방향 모색",
-      "문화기반과 / 김아림 (032-458-7244)"
-    ],
-    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015864975"
   }
 ]
