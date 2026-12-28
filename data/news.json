@@ -1,5 +1,47 @@
 [
   {
+    "nttNo": "473015",
+    "title": "(석간) 서울시 중장년취업사관학교 출범 첫해 3만 3천 명 참여…일자리 연계 두 배로",
+    "id": "seoul-473015",
+    "region": "seoul",
+    "region_name": "서울특별시",
+    "dept": "서울시50플러스재단 서울시50플러스재단",
+    "date": "2026-12-29",
+    "category": null,
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [],
+    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=473015"
+  },
+  {
+    "nttNo": "473014",
+    "title": "(석간) 서울시, 폐 치안센터 자리에‘별장길 골목정원’주민 쉼터 조성",
+    "id": "seoul-473014",
+    "region": "seoul",
+    "region_name": "서울특별시",
+    "dept": "미래공간기획관 미래공간담당관",
+    "date": "2026-12-29",
+    "category": "주택",
+    "importance_score": 100,
+    "importance": "높음",
+    "summary": [],
+    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=473014"
+  },
+  {
+    "nttNo": "473013",
+    "title": "(석간) 행정서비스 장애 발생하면 영향 범위 한눈에… 서울시, 신속 대응체계 가동",
+    "id": "seoul-473013",
+    "region": "seoul",
+    "region_name": "서울특별시",
+    "dept": "디지털도시국 정보시스템과",
+    "date": "2026-12-29",
+    "category": "행정",
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [],
+    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=473013"
+  },
+  {
     "nttNo": "473027",
     "title": "(자료제공)서울시장 사후동정 - 오세훈 시장, 28일(월) 2026년 서울시 체육인의 밤 참석",
     "id": "seoul-473027",
@@ -5590,47 +5632,5 @@
     "importance": "낮음",
     "summary": [],
     "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=470914"
-  },
-  {
-    "nttNo": "470913",
-    "title": "(엠바고10시)(석간) 서울시립 사진미술관, 소장품 기획전 《확산의 물결》 개최",
-    "id": "seoul-470913",
-    "region": "seoul",
-    "region_name": "서울특별시",
-    "dept": "시립미술관 시립미술관",
-    "date": "2026-11-24",
-    "category": "문화",
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [],
-    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=470913"
-  },
-  {
-    "nttNo": "470911",
-    "title": "(석간) AI로 기록 찾고 지도에서 확인한다…서울기록원, 기록관리 미래 논의",
-    "id": "seoul-470911",
-    "region": "seoul",
-    "region_name": "서울특별시",
-    "dept": "서울기록원 서울기록원",
-    "date": "2026-11-24",
-    "category": "문화",
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [],
-    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=470911"
-  },
-  {
-    "nttNo": "470892",
-    "title": "(엠바고15시)(자료제공) 서울시, 시내버스 필수공익사업 지정 논의를 위한 국회 토론회 개최",
-    "id": "seoul-470892",
-    "region": "seoul",
-    "region_name": "서울특별시",
-    "dept": "교통실 버스정책과",
-    "date": "2026-11-23",
-    "category": "교통",
-    "importance_score": 115,
-    "importance": "높음",
-    "summary": [],
-    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=470892"
   }
 ]
