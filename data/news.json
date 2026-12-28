@@ -1,5 +1,33 @@
 [
   {
+    "nttNo": "472928",
+    "title": "(석간) 서울시, '김포공항 고도제한' 항공안전·지역발전 조화 방안 찾는다",
+    "id": "seoul-472928",
+    "region": "seoul",
+    "region_name": "서울특별시",
+    "dept": "도시공간본부 도시계획과",
+    "date": "2026-12-28",
+    "category": "주택",
+    "importance_score": 100,
+    "importance": "높음",
+    "summary": [],
+    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=472928"
+  },
+  {
+    "nttNo": "472927",
+    "title": "(석간) ''지진이 발생한 화성 기지를 복구하라''…서울시립과학관서 즐기는 과학 방탈출",
+    "id": "seoul-472927",
+    "region": "seoul",
+    "region_name": "서울특별시",
+    "dept": "서울시립과학관 서울시립과학관",
+    "date": "2026-12-28",
+    "category": "경제",
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [],
+    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=472927"
+  },
+  {
     "nttNo": "472951",
     "title": "(자료제공) 서울시, 27일(일)~28일(월) 2~7㎝ 눈 예보에 제설 비상근무 1단계… 상황실 가동",
     "id": "seoul-472951",
@@ -5599,33 +5627,5 @@
     "importance": "낮음",
     "summary": [],
     "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=470855"
-  },
-  {
-    "nttNo": "470854",
-    "title": "(석간) 서울시, 제12회 소방안전강사 경진대회 개최…시민 안전교육 역량 높인다",
-    "id": "seoul-470854",
-    "region": "seoul",
-    "region_name": "서울특별시",
-    "dept": "소방재난본부 소방재난본부",
-    "date": "2026-11-23",
-    "category": "안전",
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [],
-    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=470854"
-  },
-  {
-    "nttNo": "470853",
-    "title": "서울시복지재단, 「2026년 제8차 장애인 자립지원 포럼」 11월 27일 개최",
-    "id": "seoul-470853",
-    "region": "seoul",
-    "region_name": "서울특별시",
-    "dept": "서울시복지재단 서울시복지재단",
-    "date": "2026-11-23",
-    "category": null,
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [],
-    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=470853"
   }
 ]
