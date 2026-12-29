@@ -1,5 +1,19 @@
 [
   {
+    "nttNo": "473084",
+    "title": "(자료제공) 서울시장 사후동정 - 오세훈 시장, 29일(화) 명동관광특구 현장 방문 및 관광정책 간담회 참석",
+    "id": "seoul-473084",
+    "region": "seoul",
+    "region_name": "서울특별시",
+    "dept": "대변인 언론담당관",
+    "date": "2026-12-29",
+    "category": "행정",
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [],
+    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=473084"
+  },
+  {
     "nttNo": "473024",
     "title": "혼인지원금 100만원부터 40·50대 낀세대 연금까지… 2027년 달라지는 서울생활",
     "id": "seoul-473024",
@@ -5618,19 +5632,5 @@
     "importance": "높음",
     "summary": [],
     "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=470990"
-  },
-  {
-    "nttNo": "470984",
-    "title": "(자료제공) 서울시장 사후동정 - 오세훈 시장, 24일(화) 한양대학교 경영대 초청 특강",
-    "id": "seoul-470984",
-    "region": "seoul",
-    "region_name": "서울특별시",
-    "dept": "대변인 언론담당관",
-    "date": "2026-11-24",
-    "category": "행정",
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [],
-    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=470984"
   }
 ]
