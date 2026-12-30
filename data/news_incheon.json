@@ -1,5 +1,60 @@
 [
   {
+    "repSeq": "DOM_0000000016308354",
+    "title": "인천시·산림청, 캠프마켓 인근 국유지에 도시숲 조성… 부지 매입비 1,200억 원 절감",
+    "date": "2026-12-30",
+    "dept": "부평혁신과",
+    "id": "incheon-DOM_0000000016308354",
+    "region": "incheon",
+    "region_name": "인천광역시",
+    "nttNo": "DOM_0000000016308354",
+    "category": null,
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [
+      "인천시·산림청, 캠프마켓 인근 국유지에 도시숲 조성… 부지 매입비 1,200억 원 절감",
+      "인천시·산림청, 캠프마켓 인근 국유지에 도시숲 조성… 부지 매입비 1,200억 원 절감",
+      "부평혁신과 / 박지연 (032-440-4663)"
+    ],
+    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016308354"
+  },
+  {
+    "repSeq": "DOM_0000000016308353",
+    "title": "인천시, 「민선 9기 100대 시정과제」 확정",
+    "date": "2026-12-30",
+    "dept": "정책기획관",
+    "id": "incheon-DOM_0000000016308353",
+    "region": "incheon",
+    "region_name": "인천광역시",
+    "nttNo": "DOM_0000000016308353",
+    "category": null,
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [
+      "인천시, 「민선 9기 100대 시정과제」 확정",
+      "인천시, 「민선 9기 100대 시정과제」 확정",
+      "정책기획관 / 윤일 (032-440-2387)"
+    ],
+    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016308353"
+  },
+  {
+    "repSeq": "DOM_0000000016308351",
+    "title": "인천시, 민선 9기 공약 204개 최종 확정… 총사업비 56조 5,371억 원",
+    "date": "2026-12-30",
+    "dept": "현안조정과",
+    "id": "incheon-DOM_0000000016308351",
+    "region": "incheon",
+    "region_name": "인천광역시",
+    "nttNo": "DOM_0000000016308351",
+    "category": null,
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [
+      "인천시가 민선 9기 시정 운영의 큰 틀이 될 204개 공약사업을 확정했다.\r\n\r\n인천광역시(시장 박찬대)는‘새로운 기준, 이제는 인천시대’라는 민선 9기 시정 비전에 따라 4대 기준·14개 분야 204개 공약사업을 최종 확정하고 이행에 들어간다고 밝혔다. 공약 이행에"
+    ],
+    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016308351"
+  },
+  {
     "repSeq": "DOM_0000000016306840",
     "title": "인천시, 여성사회교육 강사와‘찬란한 대화’… 교육 현장 목소리 듣는다",
     "date": "2026-12-30",
@@ -7413,60 +7468,5 @@
       "해양환경과 / 강현욱 (032-440-7893)"
     ],
     "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015886613"
-  },
-  {
-    "repSeq": "DOM_0000000015886610",
-    "title": "K-뮤지컬의 자부심 ‘팬레터’, 10주년의 감동 인천으로 이어간다!",
-    "date": "2026-11-04",
-    "dept": "문화예술회관",
-    "id": "incheon-DOM_0000000015886610",
-    "region": "incheon",
-    "region_name": "인천광역시",
-    "nttNo": "DOM_0000000015886610",
-    "category": null,
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [
-      "K-뮤지컬의 자부심 ‘팬레터’, 10주년의 감동 인천으로 이어간다!",
-      "K-뮤지컬의 자부심 ‘팬레터’, 10주년의 감동 인천으로 이어간다!",
-      "문화예술회관 / 정수산나 (032-420-2736)"
-    ],
-    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015886610"
-  },
-  {
-    "repSeq": "DOM_0000000015886609",
-    "title": "인천시, 어장 경계·조업정보 한눈에 …해양수산 앱‘인천수산정보’출시",
-    "date": "2026-11-04",
-    "dept": "수산자원연구소",
-    "id": "incheon-DOM_0000000015886609",
-    "region": "incheon",
-    "region_name": "인천광역시",
-    "nttNo": "DOM_0000000015886609",
-    "category": null,
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [
-      "인천광역시 수산자원연구소는 인천 해역의 어장 경계와 조업 관련 정보를 현장에서 손쉽게 확인할 수 있는 모바일 앱 ‘인천수산정보’를 개발해 구글 플레이에 정식 출시했다고 밝혔다.\r\n\r\n그동안 육상에서는 지적도와 도로, 건물 등 다양한 위치 기반 정보를 쉽게 확인할 수 있"
-    ],
-    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015886609"
-  },
-  {
-    "repSeq": "DOM_0000000015886608",
-    "title": "인천시립박물관,‘세종을 다시 보다’인문학 강좌 개최",
-    "date": "2026-11-04",
-    "dept": "전시교육부",
-    "id": "incheon-DOM_0000000015886608",
-    "region": "incheon",
-    "region_name": "인천광역시",
-    "nttNo": "DOM_0000000015886608",
-    "category": null,
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [
-      "인천시립박물관,‘세종을 다시 보다’인문학 강좌 개최",
-      "인천시립박물관,‘세종을 다시 보다’인문학 강좌 개최",
-      "전시교육부 / 이현아 (032-440-6732)"
-    ],
-    "url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015886608"
   }
 ]

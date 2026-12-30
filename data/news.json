@@ -1,5 +1,47 @@
 [
   {
+    "nttNo": "473130",
+    "title": "(자료제공) 서울시장 사후동정 - 오세훈 시장 30일(수) 서울아레나 개관 대비 창동차량기지 방문",
+    "id": "seoul-473130",
+    "region": "seoul",
+    "region_name": "서울특별시",
+    "dept": "대변인 언론담당관",
+    "date": "2026-12-30",
+    "category": "행정",
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [],
+    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=473130"
+  },
+  {
+    "nttNo": "473123",
+    "title": "(엠바고14시30분) 서울시, 국내 첫 영구임대 하계5단지 전국 최초 재정비 착공… '살고 싶은 임대주택' 시대 연다",
+    "id": "seoul-473123",
+    "region": "seoul",
+    "region_name": "서울특별시",
+    "dept": "주택실 공공주택과",
+    "date": "2026-12-30",
+    "category": "주택",
+    "importance_score": 130,
+    "importance": "높음",
+    "summary": [],
+    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=473123"
+  },
+  {
+    "nttNo": "473121",
+    "title": "(엠바고11시30분) 평생 갈고닦은 기술, 이제는 다음 세대로…서울시, '서울 명장' 5인 선정",
+    "id": "seoul-473121",
+    "region": "seoul",
+    "region_name": "서울특별시",
+    "dept": "경제실 뷰티패션산업과",
+    "date": "2026-12-30",
+    "category": "경제",
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [],
+    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=473121"
+  },
+  {
     "nttNo": "473113",
     "title": "(자료제공) 서울시, 2026년 시정 결산… '서울의 7개 결정적 순간' 발표",
     "id": "seoul-473113",
@@ -5590,47 +5632,5 @@
     "importance": "높음",
     "summary": [],
     "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=471075"
-  },
-  {
-    "nttNo": "471074",
-    "title": "(보도참고자료)서울시 ＂남산 케이블카 재허가만으로는 독점 해소 한계… 곤돌라 신속 도입해야＂",
-    "id": "seoul-471074",
-    "region": "seoul",
-    "region_name": "서울특별시",
-    "dept": "균형발전본부 도시정비과",
-    "date": "2026-11-25",
-    "category": "주택",
-    "importance_score": 105,
-    "importance": "높음",
-    "summary": [],
-    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=471074"
-  },
-  {
-    "nttNo": "471030",
-    "title": "(보도참고자료) 서울시, ''통합심의 권한이양, 500세대 이하 보다 더 퇴행…전면 철회 촉구''",
-    "id": "seoul-471030",
-    "region": "seoul",
-    "region_name": "서울특별시",
-    "dept": "주택실 주거정비과",
-    "date": "2026-11-25",
-    "category": "주택",
-    "importance_score": 105,
-    "importance": "높음",
-    "summary": [],
-    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=471030"
-  },
-  {
-    "nttNo": "471028",
-    "title": "(엠바고14시) 서울시 공공예식 3년 새 7.5배로… 오세훈 시장, 4쌍 부부 만나 예식 경험·개선 의견 들어",
-    "id": "seoul-471028",
-    "region": "seoul",
-    "region_name": "서울특별시",
-    "dept": "여성가족실 가족담당관",
-    "date": "2026-11-25",
-    "category": "복지",
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [],
-    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=471028"
   }
 ]
