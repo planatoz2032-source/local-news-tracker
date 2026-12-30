@@ -1,5 +1,66 @@
 [
   {
+    "nttNo": "473143",
+    "title": "(자료제공)서울시장 동정 - 오세훈 시장, 31일(목) 2026년 제야의 종 타종행사 참석",
+    "id": "seoul-473143",
+    "region": "seoul",
+    "region_name": "서울특별시",
+    "dept": "대변인 언론담당관",
+    "date": "2026-12-31",
+    "category": "행정",
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [
+      "□ 오세훈 서울시장은 2026년의 마지막 날인 31일(목) 보신각에서 열리는 ‘2026년 제야의 종 타종행사’에 참석해 시민들과 함께 새해를 맞이한다.",
+      "□ 오 시장은 행사에 앞서 서울시청에서 시민 타종인사들과 간담회를 갖고 한 해 동안 각자의 자리에서 우리 사회에 귀감이 된 시민들의 노고를 격려한다.",
+      "□ 이어 보신각 특설무대에서 시민들에게 한 해를 마무리하는 송년 인사와 2027년 새해를 맞이하는 덕담을 전하고, 자정에 맞춰 타종인사들과 함께 새해를 알리는 보신각 타종을 진행한다.",
+      "□ ‘모두의 빛’을 주제로 열리는 올해 행사에는 오 시장을 비롯해 각계각층을 대표하는 타종인사 17명이 참여해 총 33회 종을 울린다."
+    ],
+    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=473143"
+  },
+  {
+    "nttNo": "473133",
+    "title": "(석간) 서울 외국인 카드 소비 11조 원 돌파… 관광객 증가율의 2.3배, 곳곳서 '빵지순례'",
+    "id": "seoul-473133",
+    "region": "seoul",
+    "region_name": "서울특별시",
+    "dept": "관광체육국 관광정책과",
+    "date": "2026-12-31",
+    "category": "문화",
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [],
+    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=473133"
+  },
+  {
+    "nttNo": "473132",
+    "title": "(석간) 서울시, 노후주택 집수리 최대 1,200만 원 보조…「온(穩)동네」 겨울호서 한눈에",
+    "id": "seoul-473132",
+    "region": "seoul",
+    "region_name": "서울특별시",
+    "dept": "주택실 모아주택과",
+    "date": "2026-12-31",
+    "category": "주택",
+    "importance_score": 115,
+    "importance": "높음",
+    "summary": [],
+    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=473132"
+  },
+  {
+    "nttNo": "473131",
+    "title": "(석간) ''삶의 질 높이고 행복의 양 늘려요'' 서울시, 신년맞이 서울꿈새김판 새 단장",
+    "id": "seoul-473131",
+    "region": "seoul",
+    "region_name": "서울특별시",
+    "dept": "홍보기획관 홍보담당관",
+    "date": "2026-12-31",
+    "category": "행정",
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [],
+    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=473131"
+  },
+  {
     "nttNo": "473130",
     "title": "(자료제공) 서울시장 사후동정 - 오세훈 시장 30일(수) 서울아레나 개관 대비 창동차량기지 방문",
     "id": "seoul-473130",
@@ -5576,61 +5637,5 @@
     "importance": "낮음",
     "summary": [],
     "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=471082"
-  },
-  {
-    "nttNo": "471081",
-    "title": "(석간) 서울신용보증재단, '2026년 대한민국 규제혁신 대상' 대통령 표창 수상",
-    "id": "seoul-471081",
-    "region": "seoul",
-    "region_name": "서울특별시",
-    "dept": "서울신용보증재단 서울신용보증재단",
-    "date": "2026-11-26",
-    "category": "경제",
-    "importance_score": 15,
-    "importance": "낮음",
-    "summary": [],
-    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=471081"
-  },
-  {
-    "nttNo": "471080",
-    "title": "(석간) 서울식물원, 중국 선전 선호식물원과 식물 보전·연구협력 업무협약 체결",
-    "id": "seoul-471080",
-    "region": "seoul",
-    "region_name": "서울특별시",
-    "dept": "서울식물원 서울식물원",
-    "date": "2026-11-26",
-    "category": "환경",
-    "importance_score": 15,
-    "importance": "낮음",
-    "summary": [],
-    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=471080"
-  },
-  {
-    "nttNo": "471079",
-    "title": "(석간) ''과자는 왜 바삭할까''…서울시립과학관, 과자 속 숨은 과학을 만나다",
-    "id": "seoul-471079",
-    "region": "seoul",
-    "region_name": "서울특별시",
-    "dept": "서울시립과학관 서울시립과학관",
-    "date": "2026-11-26",
-    "category": "경제",
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [],
-    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=471079"
-  },
-  {
-    "nttNo": "471075",
-    "title": "(보도참고자료) 서울시, 주택공급 확대하려면 정비사업 규제부터 풀어야… 국토부에 개선 촉구",
-    "id": "seoul-471075",
-    "region": "seoul",
-    "region_name": "서울특별시",
-    "dept": "주택실 주거정비과",
-    "date": "2026-11-25",
-    "category": "주택",
-    "importance_score": 165,
-    "importance": "높음",
-    "summary": [],
-    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=471075"
   }
 ]
