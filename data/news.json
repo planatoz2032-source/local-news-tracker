@@ -1,5 +1,38 @@
 [
   {
+    "nttNo": "473258",
+    "title": "(자료제공) 서울시장 사후동정 - 오세훈 시장 31일(목) 2026 서울콘-크리에이티브포스 어워즈 참석",
+    "id": "seoul-473258",
+    "region": "seoul",
+    "region_name": "서울특별시",
+    "dept": "언론담당관",
+    "date": "2026-12-31",
+    "category": null,
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [
+      "□ 오세훈 서울시장은 31일(목) 오후 동대문디자인플라자(DDP) 컨퍼런스홀에서 열린 ‘2026 서울콘-크리에이티브포스 어워즈’에 참석해 서울의 도시 브랜드와 주요 정책, 우수 중소기업을 국내외에 알리는 데 기여한 크리에이터들을 격려하고 시상했다.",
+      "○ 크리에이티브포스(CreativeForce)는 서울시와 서울경제진흥원(SBA)이 발굴·육성하는 1인 미디어 창작자 그룹으로, 다양한 콘텐츠를 통해 서울의 매력과 주요 정책, 우수 중소기업의 제품·서비스 등을 알리고 있다. 이번 어워즈는 한 해 동안의 활동 성과를 공유하고 우수 크리에이터를 격려하기 위해 마련됐다.",
+      "□ 먼저 오 시장은 서울의 문화와 도시 브랜드를 전 세계에 알릴 K-크리에이터 앰버서더 5개 팀에 위촉장을 수여했다. 이어 ▲우수 뷰티 크리에이티브포스 ▲우수 창조PD ▲코어 크포 ▲24시간 활력경제 활성화 등 각 부문에서 뛰어난 활약을 펼친 총 22개 팀을 시상했다.",
+      "○ K-크리에이터 앰버서더로는 ▲4인조 걸밴드 QWER ▲김프로(KIMPRO) ▲인도네시아 라이징 스타 빌메이 ▲일본 인기 유튜버 잇세이 ▲인기캐릭터 잔망루피가 위촉됐다."
+    ],
+    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=473258"
+  },
+  {
+    "nttNo": "473253",
+    "title": "(자료제공) 서울시 전월세 안정, 끊임없는 공급이 답… 4대 대책 가동, 정부정책 전환 촉구",
+    "id": "seoul-473253",
+    "region": "seoul",
+    "region_name": "서울특별시",
+    "dept": "주택실 주택정책과",
+    "date": "2026-12-31",
+    "category": "주택",
+    "importance_score": 135,
+    "importance": "높음",
+    "summary": [],
+    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=473253"
+  },
+  {
     "nttNo": "473202",
     "title": "(자료제공) 새해 첫날 영하 14도 …서울시, 신년 한파에 안전관리·취약계층 보호 총력",
     "id": "seoul-473202",
@@ -5609,33 +5642,5 @@
     "importance": "높음",
     "summary": [],
     "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=471107"
-  },
-  {
-    "nttNo": "471105",
-    "title": "서울 야간경제에 불 밝힐 '반딧불이버스'…11월 27일(금) 운행 개시",
-    "id": "seoul-471105",
-    "region": "seoul",
-    "region_name": "서울특별시",
-    "dept": "교통실 버스정책과",
-    "date": "2026-11-26",
-    "category": "교통",
-    "importance_score": 115,
-    "importance": "높음",
-    "summary": [],
-    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=471105"
-  },
-  {
-    "nttNo": "471104",
-    "title": "서울시, 중장년·예비 신혼부부도 임대보증금 무이자 지원… 장기안심주택 7천호 모집",
-    "id": "seoul-471104",
-    "region": "seoul",
-    "region_name": "서울특별시",
-    "dept": "주택실 주택정책과",
-    "date": "2026-11-26",
-    "category": "주택",
-    "importance_score": 130,
-    "importance": "높음",
-    "summary": [],
-    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=471104"
   }
 ]
