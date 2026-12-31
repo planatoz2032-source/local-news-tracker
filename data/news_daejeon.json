@@ -1,5 +1,100 @@
 [
   {
+    "ntatcSeq": "1533579536",
+    "title": "겨울방학, 그림책 속 상상의 세계로 떠나요",
+    "dept": "한밭도서관",
+    "date": "2027-01-01",
+    "url": "https://www.daejeon.go.kr/drh/board/boardNormalView.do?boardId=normal_0189&menuSeq=6825&searchCondition=&searchKeyword=&pageIndex=1&recordCountPerPage=10&ntatcSeq=1533579536",
+    "id": "daejeon-1533579536",
+    "region": "daejeon",
+    "region_name": "대전광역시",
+    "nttNo": "1533579536",
+    "category": null,
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [
+      "겨울방학, 그림책 속 상상의 세계로 떠나요 | 대전광역시청",
+      "이 누리집은 대한민국 공식 전자정부 누리집입니다.",
+      "겨울방학, 그림책 속 상상의 세계로 떠나요"
+    ]
+  },
+  {
+    "ntatcSeq": "1533578912",
+    "title": "책가도, 시간을 넘어 미래를 열다",
+    "dept": "동대전도서관",
+    "date": "2027-01-01",
+    "url": "https://www.daejeon.go.kr/drh/board/boardNormalView.do?boardId=normal_0189&menuSeq=6825&searchCondition=&searchKeyword=&pageIndex=1&recordCountPerPage=10&ntatcSeq=1533578912",
+    "id": "daejeon-1533578912",
+    "region": "daejeon",
+    "region_name": "대전광역시",
+    "nttNo": "1533578912",
+    "category": null,
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [
+      "책가도, 시간을 넘어 미래를 열다 | 대전광역시청",
+      "이 누리집은 대한민국 공식 전자정부 누리집입니다.",
+      "책가도, 시간을 넘어 미래를 열다.hwpx(508.2KB)"
+    ]
+  },
+  {
+    "ntatcSeq": "1533577811",
+    "title": "지역 작가 14인의‘다정한 그림, 다정한 시선’",
+    "dept": "한밭도서관",
+    "date": "2027-01-01",
+    "url": "https://www.daejeon.go.kr/drh/board/boardNormalView.do?boardId=normal_0189&menuSeq=6825&searchCondition=&searchKeyword=&pageIndex=1&recordCountPerPage=10&ntatcSeq=1533577811",
+    "id": "daejeon-1533577811",
+    "region": "daejeon",
+    "region_name": "대전광역시",
+    "nttNo": "1533577811",
+    "category": null,
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [
+      "지역 작가 14인의‘다정한 그림, 다정한 시선’ | 대전광역시청",
+      "이 누리집은 대한민국 공식 전자정부 누리집입니다.",
+      "지역 작가 14인의‘다정한 그림, 다정한 시선’"
+    ]
+  },
+  {
+    "ntatcSeq": "1533576279",
+    "title": "대전시향 희망과 설렘의 새해 첫 무대",
+    "dept": "문화예술과",
+    "date": "2027-01-01",
+    "url": "https://www.daejeon.go.kr/drh/board/boardNormalView.do?boardId=normal_0189&menuSeq=6825&searchCondition=&searchKeyword=&pageIndex=1&recordCountPerPage=10&ntatcSeq=1533576279",
+    "id": "daejeon-1533576279",
+    "region": "daejeon",
+    "region_name": "대전광역시",
+    "nttNo": "1533576279",
+    "category": null,
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [
+      "대전시향 희망과 설렘의 새해 첫 무대 | 대전광역시청",
+      "이 누리집은 대한민국 공식 전자정부 누리집입니다.",
+      "대전시향 희망과 설렘의 새해 첫 무대.hwpx(335.3KB)"
+    ]
+  },
+  {
+    "ntatcSeq": "1533575167",
+    "title": "외국인 유학생, 대전에서 살기 더 좋아진다",
+    "dept": "대학정책과",
+    "date": "2027-01-01",
+    "url": "https://www.daejeon.go.kr/drh/board/boardNormalView.do?boardId=normal_0189&menuSeq=6825&searchCondition=&searchKeyword=&pageIndex=1&recordCountPerPage=10&ntatcSeq=1533575167",
+    "id": "daejeon-1533575167",
+    "region": "daejeon",
+    "region_name": "대전광역시",
+    "nttNo": "1533575167",
+    "category": null,
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [
+      "외국인 유학생, 대전에서 살기 더 좋아진다 | 대전광역시청",
+      "이 누리집은 대한민국 공식 전자정부 누리집입니다.",
+      "외국인 유학생, 대전에서 살기 더 좋아진다"
+    ]
+  },
+  {
     "ntatcSeq": "1533523575",
     "title": "대전시립박물관, 교육 개발 우수 기관 선정",
     "dept": "시립박물관",
@@ -7502,101 +7597,6 @@
       "세계적 바이오 기업 머크, 대전 생산센터 준공 | 대전광역시청",
       "이 누리집은 대한민국 공식 전자정부 누리집입니다.",
       "세계적 바이오 기업 머크, 대전 생산센터 준공"
-    ]
-  },
-  {
-    "ntatcSeq": "1525497490",
-    "title": "제38회 대전농업인의 날 행사 개최",
-    "dept": "대전농업기술센터",
-    "date": "2026-10-29",
-    "url": "https://www.daejeon.go.kr/drh/board/boardNormalView.do?boardId=normal_0189&menuSeq=6825&searchCondition=&searchKeyword=&pageIndex=1&recordCountPerPage=10&ntatcSeq=1525497490",
-    "id": "daejeon-1525497490",
-    "region": "daejeon",
-    "region_name": "대전광역시",
-    "nttNo": "1525497490",
-    "category": null,
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [
-      "제38회 대전농업인의 날 행사 개최 | 대전광역시청",
-      "이 누리집은 대한민국 공식 전자정부 누리집입니다.",
-      "제38회 대전농업인의 날 행사 개최.hwp(131.5KB)"
-    ]
-  },
-  {
-    "ntatcSeq": "1525496560",
-    "title": "대전시 제61회 전국기능경기대회 선수단 해단",
-    "dept": "일자리경제정책과",
-    "date": "2026-10-29",
-    "url": "https://www.daejeon.go.kr/drh/board/boardNormalView.do?boardId=normal_0189&menuSeq=6825&searchCondition=&searchKeyword=&pageIndex=1&recordCountPerPage=10&ntatcSeq=1525496560",
-    "id": "daejeon-1525496560",
-    "region": "daejeon",
-    "region_name": "대전광역시",
-    "nttNo": "1525496560",
-    "category": null,
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [
-      "대전시 제61회 전국기능경기대회 선수단 해단 | 대전광역시청",
-      "이 누리집은 대한민국 공식 전자정부 누리집입니다.",
-      "대전시 제61회 전국기능경기대회 선수단 해단"
-    ]
-  },
-  {
-    "ntatcSeq": "1525495248",
-    "title": "‘대전시, 대한민국 대표 관광지로 도약하길’",
-    "dept": "관광진흥과",
-    "date": "2026-10-29",
-    "url": "https://www.daejeon.go.kr/drh/board/boardNormalView.do?boardId=normal_0189&menuSeq=6825&searchCondition=&searchKeyword=&pageIndex=1&recordCountPerPage=10&ntatcSeq=1525495248",
-    "id": "daejeon-1525495248",
-    "region": "daejeon",
-    "region_name": "대전광역시",
-    "nttNo": "1525495248",
-    "category": null,
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [
-      "‘대전시, 대한민국 대표 관광지로 도약하길’ | 대전광역시청",
-      "이 누리집은 대한민국 공식 전자정부 누리집입니다.",
-      "‘대전시, 대한민국 대표 관광지로 도약하길’"
-    ]
-  },
-  {
-    "ntatcSeq": "1525494540",
-    "title": "\"온통 청렴한 도시 대전, 함께 만들어요”",
-    "dept": "감사위원회",
-    "date": "2026-10-29",
-    "url": "https://www.daejeon.go.kr/drh/board/boardNormalView.do?boardId=normal_0189&menuSeq=6825&searchCondition=&searchKeyword=&pageIndex=1&recordCountPerPage=10&ntatcSeq=1525494540",
-    "id": "daejeon-1525494540",
-    "region": "daejeon",
-    "region_name": "대전광역시",
-    "nttNo": "1525494540",
-    "category": null,
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [
-      "\"온통 청렴한 도시 대전, 함께 만들어요” | 대전광역시청",
-      "이 누리집은 대한민국 공식 전자정부 누리집입니다.",
-      "\"온통 청렴한 도시 대전, 함께 만들어요”"
-    ]
-  },
-  {
-    "ntatcSeq": "1525493198",
-    "title": "대전시-에어버스(AirBus) 절충교역 사업설명회",
-    "dept": "기업지원과",
-    "date": "2026-10-29",
-    "url": "https://www.daejeon.go.kr/drh/board/boardNormalView.do?boardId=normal_0189&menuSeq=6825&searchCondition=&searchKeyword=&pageIndex=1&recordCountPerPage=10&ntatcSeq=1525493198",
-    "id": "daejeon-1525493198",
-    "region": "daejeon",
-    "region_name": "대전광역시",
-    "nttNo": "1525493198",
-    "category": null,
-    "importance_score": 115,
-    "importance": "높음",
-    "summary": [
-      "대전시-에어버스(AirBus) 절충교역 사업설명회 | 대전광역시청",
-      "이 누리집은 대한민국 공식 전자정부 누리집입니다.",
-      "대전시-에어버스(AirBus) 절충교역 사업설명회"
     ]
   }
 ]
