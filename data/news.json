@@ -1,5 +1,38 @@
 [
   {
+    "nttNo": "473275",
+    "title": "(보도참고자료) 서울시 한파 일일상황보고(01.01. 주간)",
+    "id": "seoul-473275",
+    "region": "seoul",
+    "region_name": "서울특별시",
+    "dept": "재난안전실 재난안전예방과",
+    "date": "2027-01-01",
+    "category": "안전",
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [],
+    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=473275"
+  },
+  {
+    "nttNo": "473273",
+    "title": "(자료제공)서울시장 사후동정 - 오세훈 시장. 1일(금) - 동행식당 사장님 및 쪽방주민 새해 동행밥상 참석",
+    "id": "seoul-473273",
+    "region": "seoul",
+    "region_name": "서울특별시",
+    "dept": "대변인 언론담당관",
+    "date": "2027-01-01",
+    "category": "행정",
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [
+      "□ 오세훈 서울시장이 2027년 새해 첫 시민 소통 일정으로 사회적 약자와 함께하는 현장을 찾아 따뜻한 동행의 의미를 되새기며 한 해를 시작했다.",
+      "□ 오 시장은 1일(금) 오후 용산구에 위치한 동행식당 ‘만냥의 행복’을 찾아 동행식당 사장님, 쪽방주민, 쪽방상담소 관계자 등 30여 명과 함께 현장의 목소리를 듣고 소통하는 시간을 가졌다.",
+      "○ 서울시가 2022년 8월부터 운영하고 있는 ‘동행식당’은 취사 여건이 열악한 쪽방주민들에게 하루 한 끼 따뜻한 식사를 제공하는 사업으로, 쪽방주민이 원하는 메뉴를 직접 선택해 식사할 수 있도록 지원하고 있다.",
+      "□ 오 시장은 동행식당 사장님, 쪽방주민들과 떡국을 먹으며 새해 덕담을 나누고 식당 운영과 이용 과정에서의 애로사항, 동행식당을 통해 달라진 주민들의 일상과 현장에서 싹튼 따뜻한 이야기들을 들었다. 특히 식사 제공을 넘어 주민들의 건강과 안부까지 세심하게 살피며 이웃사랑을 실천해 온 사장님들에게 깊은 감사의 마음을 전했다."
+    ],
+    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=473273"
+  },
+  {
     "nttNo": "473265",
     "title": "(보도참고자료) 서울시 한파 일일상황보고(12.31.~01.01. 야간)",
     "id": "seoul-473265",
@@ -5617,33 +5650,5 @@
     "importance": "낮음",
     "summary": [],
     "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=471151"
-  },
-  {
-    "nttNo": "471150",
-    "title": "(석간) 서울시설공단, 교량 콘크리트 떨어짐 위험 잡는 AI 점검장비 개발",
-    "id": "seoul-471150",
-    "region": "seoul",
-    "region_name": "서울특별시",
-    "dept": "서울시설공단 서울시설공단",
-    "date": "2026-11-27",
-    "category": "행정",
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [],
-    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=471150"
-  },
-  {
-    "nttNo": "471149",
-    "title": "(석간) 명예시민학위제 학습 결과물 46건 한자리에…서울 탐사보고·시니어 AI 체험존 제안까지",
-    "id": "seoul-471149",
-    "region": "seoul",
-    "region_name": "서울특별시",
-    "dept": "서울시평생교육진흥원 서울시평생교육진흥원",
-    "date": "2026-11-27",
-    "category": null,
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [],
-    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=471149"
   }
 ]
