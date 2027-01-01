@@ -1,5 +1,64 @@
 [
   {
+    "nttNo": "473265",
+    "title": "(보도참고자료) 서울시 한파 일일상황보고(12.31.~01.01. 야간)",
+    "id": "seoul-473265",
+    "region": "seoul",
+    "region_name": "서울특별시",
+    "dept": "재난안전실 재난안전예방과",
+    "date": "2027-01-01",
+    "category": "안전",
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [],
+    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=473265"
+  },
+  {
+    "nttNo": "473263",
+    "title": "(자료제공)서울시장 사후동정 - 오세훈 시장, 1일(금) 정미년(丁未年) 새해 맞아 국립서울현충원 참배",
+    "id": "seoul-473263",
+    "region": "seoul",
+    "region_name": "서울특별시",
+    "dept": "대변인 언론담당관",
+    "date": "2027-01-01",
+    "category": "행정",
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [
+      "□ 오세훈 서울시장은 2027년 정미년(丁未年) 새해 첫날인 1일(금) 오전 9시 20분 국립서울현충원(동작구 현충로 210)을 찾아 순국선열과 호국영령의 숭고한 뜻을 기렸다.",
+      "□ 오 시장은 서울시 간부, 자치구청장 등과 함께 현충탑에서 헌화·분향하고 묵념한 뒤 방명록에 “헌정질서가 바로 선 나라, 삶의 질 특별시 반드시 만들겠습니다”라는 글을 남기며 새해 시정 운영의 각오를 다졌다."
+    ],
+    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=473263"
+  },
+  {
+    "nttNo": "473250",
+    "title": "서울시 모아센터, 우리 동네 화재 안전 살핀다…소화기 비치·근무자 교육",
+    "id": "seoul-473250",
+    "region": "seoul",
+    "region_name": "서울특별시",
+    "dept": "주택실 모아주택과",
+    "date": "2027-01-01",
+    "category": "주택",
+    "importance_score": 100,
+    "importance": "높음",
+    "summary": [],
+    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=473250"
+  },
+  {
+    "nttNo": "473249",
+    "title": "에스컬레이터 넘어지는 어르신 온몸으로 받으며 연쇄사고 막아…2026 지하철 의인 15명 선정",
+    "id": "seoul-473249",
+    "region": "seoul",
+    "region_name": "서울특별시",
+    "dept": "서울교통공사 서울교통공사",
+    "date": "2027-01-01",
+    "category": "교통",
+    "importance_score": 115,
+    "importance": "높음",
+    "summary": [],
+    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=473249"
+  },
+  {
     "nttNo": "473258",
     "title": "(자료제공) 서울시장 사후동정 - 오세훈 시장 31일(목) 2026 서울콘-크리에이티브포스 어워즈 참석",
     "id": "seoul-473258",
@@ -5586,61 +5645,5 @@
     "importance": "낮음",
     "summary": [],
     "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=471149"
-  },
-  {
-    "nttNo": "471164",
-    "title": "(자료제공) 서울시장 사후동정 - 오세훈 시장 26일(목), 2026 서울 보육인 한마당 축제 참석",
-    "id": "seoul-471164",
-    "region": "seoul",
-    "region_name": "서울특별시",
-    "dept": "대변인 언론담당관",
-    "date": "2026-11-26",
-    "category": "행정",
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [],
-    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=471164"
-  },
-  {
-    "nttNo": "471146",
-    "title": "(자료제공) 서울시장 사후동정 - 오세훈 시장, 26일(목) 제61회 전국여성대회 참석",
-    "id": "seoul-471146",
-    "region": "seoul",
-    "region_name": "서울특별시",
-    "dept": "대변인 언론담당관",
-    "date": "2026-11-26",
-    "category": "행정",
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [],
-    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=471146"
-  },
-  {
-    "nttNo": "471115",
-    "title": "(엠바고17시) 서울역사박물관-광명시-연세대, 기증유물특별전 《사대부본색 정원용》 공동주최 업무협약 체결",
-    "id": "seoul-471115",
-    "region": "seoul",
-    "region_name": "서울특별시",
-    "dept": "서울역사박물관 서울역사박물관",
-    "date": "2026-11-26",
-    "category": "문화",
-    "importance_score": 15,
-    "importance": "낮음",
-    "summary": [],
-    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=471115"
-  },
-  {
-    "nttNo": "471107",
-    "title": "(엠바고10시30분)(석간) 서울 최대 규모 재개발 한남3구역, 23년 만에 첫 삽… 5,970세대 미니 신도시로",
-    "id": "seoul-471107",
-    "region": "seoul",
-    "region_name": "서울특별시",
-    "dept": "주택실 재정비촉진과",
-    "date": "2026-11-26",
-    "category": "주택",
-    "importance_score": 115,
-    "importance": "높음",
-    "summary": [],
-    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=471107"
   }
 ]
