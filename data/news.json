@@ -1,5 +1,19 @@
 [
   {
+    "nttNo": "473278",
+    "title": "(보도참고자료) 서울시 한파 일일상황보고(01.01.~01.02. 야간)",
+    "id": "seoul-473278",
+    "region": "seoul",
+    "region_name": "서울특별시",
+    "dept": "재난안전실 재난안전예방과",
+    "date": "2027-01-02",
+    "category": "안전",
+    "importance_score": 0,
+    "importance": "낮음",
+    "summary": [],
+    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=473278"
+  },
+  {
     "nttNo": "473275",
     "title": "(보도참고자료) 서울시 한파 일일상황보고(01.01. 주간)",
     "id": "seoul-473275",
@@ -5636,19 +5650,5 @@
     "importance": "낮음",
     "summary": [],
     "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=471152"
-  },
-  {
-    "nttNo": "471151",
-    "title": "(석간) 아프리카 튀니지는 왜 120을 찾았을까 서울의 민원상담 노하우, 세계가 배운다!",
-    "id": "seoul-471151",
-    "region": "seoul",
-    "region_name": "서울특별시",
-    "dept": "서울시120다산콜재단 서울시120다산콜재단",
-    "date": "2026-11-27",
-    "category": null,
-    "importance_score": 0,
-    "importance": "낮음",
-    "summary": [],
-    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=471151"
   }
 ]
